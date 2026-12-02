@@ -21,6 +21,7 @@
   <link rel="sitemap" type="application/xml" href="https://pareenaom.home4you.in/sitemap.xml">
   <link rel="icon" type="image/svg+xml" href="/home4you-favicon.svg">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="calculator.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -67,7 +68,7 @@
       <a href="#availability">Resale &amp; rent</a>
       <a href="#owners">For owners</a>
       <a href="#enquire">Enquire</a>
-      <a class="calculator-nav" href="home-loan-emi-calculator.html">Home loan EMI calculator</a>
+      <button class="calculator-nav" type="button" data-open-calculator>Home loan EMI calculator</button>
       <a class="header-cta" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I%20have%20a%20Pareena%20Om%20Apartment%20property%20enquiry." target="_blank" rel="noopener noreferrer">WhatsApp us ↗</a>
     </nav>
   </header>
@@ -210,6 +211,14 @@
     <span class="footer-copy">© <span id="year"></span> Home4You Realty. All rights reserved.</span>
     <a class="back-top" href="https://home4you.in/#dwarka-expressway">Explore Dwarka Expressway projects ↗</a>
   </footer>
+  <dialog class="calculator-modal" id="emi-calculator-modal" aria-label="Home loan EMI calculator">
+    <div class="calculator-modal-bar">
+      <span>Home loan EMI calculator · Pareena Om Apartment</span>
+      <button type="button" data-close-calculator aria-label="Close EMI calculator">×</button>
+    </div>
+    <iframe src="home-loan-emi-calculator.html?embed=1" title="Home loan EMI calculator for Pareena Om Apartment"></iframe>
+  </dialog>
   <script src="script.js"></script>
+  <script src="calculator.js"></script>
 </body>
 </html>

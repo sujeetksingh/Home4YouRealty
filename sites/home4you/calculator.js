@@ -1,4 +1,43 @@
 (() => {
+  const dialog = document.getElementById('emi-calculator-modal');
+  if (dialog) {
+    const calculatorFrame = dialog.querySelector('iframe');
+    const closeOnEscape = event => {
+      if (event.key === 'Escape' && dialog.open) {
+        event.preventDefault();
+        dialog.close();
+      }
+    };
+    const listenForFrameEscape = () => {
+      if (calculatorFrame.contentDocument) {
+        calculatorFrame.contentDocument.addEventListener('keydown', closeOnEscape);
+      }
+    };
+    calculatorFrame.addEventListener('load', listenForFrameEscape);
+    listenForFrameEscape();
+
+    document.querySelectorAll('[data-open-calculator]').forEach(button => {
+      button.addEventListener('click', () => {
+        const nav = document.querySelector('.nav.open');
+        const menuButton = document.querySelector('.menu-toggle');
+        if (nav && menuButton) {
+          nav.classList.remove('open');
+          menuButton.setAttribute('aria-expanded', 'false');
+          menuButton.textContent = '☰';
+        }
+        dialog.showModal();
+      });
+    });
+    dialog.querySelector('[data-close-calculator]').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', event => {
+      if (event.target === dialog) dialog.close();
+    });
+  }
+
+  if (new URLSearchParams(window.location.search).get('embed') === '1') {
+    document.body.classList.add('calculator-embedded');
+  }
+
   const form = document.getElementById('emi-calculator');
   if (!form) return;
 

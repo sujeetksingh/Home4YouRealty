@@ -14,7 +14,7 @@ a{color:inherit;text-decoration:none}
 .site-header nav{display:flex;align-items:center;gap:28px;font-size:11px}
 .site-header nav a:not(.header-cta):hover,.footer>a:last-child:hover{color:#98783f}
 .header-cta{padding:13px 17px;background:var(--ink);color:#fff}
-.calculator-nav{padding:10px 12px;border:1px solid var(--gold);color:var(--ink);font-weight:600;white-space:nowrap}
+.calculator-nav{padding:10px 12px;border:1px solid var(--gold);border-radius:3px;background:transparent;color:var(--ink);font:600 11px var(--sans);white-space:nowrap;cursor:pointer}
 .hero{min-height:590px;position:relative;display:flex;align-items:center;overflow:hidden;background:var(--ink);color:#fff}
 .hero-image,.hero-shade{position:absolute;inset:0}
 .hero-image{background-image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2200&q=85');background-size:cover;background-position:center 55%;opacity:.62}

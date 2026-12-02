@@ -22,6 +22,7 @@
   <link rel="icon" type="image/svg+xml" href="home4you-favicon.svg">
   <link rel="preconnect" href="https://images.unsplash.com">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="calculator.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -71,7 +72,7 @@
       <a href="#services">Services</a>
       <a href="#approach">About</a>
       <a href="#contact">Contact</a>
-      <a class="calculator-nav" href="home-loan-emi-calculator.html">Home loan EMI calculator</a>
+      <button class="calculator-nav" type="button" data-open-calculator>Home loan EMI calculator</button>
       <a class="nav-cta" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I%27m%20looking%20for%20a%20property%20in%20Gurugram." target="_blank" rel="noopener">WhatsApp us ↗</a>
     </nav>
   </header>
@@ -324,7 +325,15 @@
     <span class="footer-copy">© <span id="year"></span> Home4You Realty. All rights reserved.</span>
     <a class="back-top" href="#home">BACK TO TOP ↑</a>
   </footer>
+  <dialog class="calculator-modal" id="emi-calculator-modal" aria-label="Home loan EMI calculator">
+    <div class="calculator-modal-bar">
+      <span>Home loan EMI calculator</span>
+      <button type="button" data-close-calculator aria-label="Close EMI calculator">×</button>
+    </div>
+    <iframe src="home-loan-emi-calculator.html?embed=1" title="Home loan EMI calculator"></iframe>
+  </dialog>
   <script src="properties.js"></script>
   <script src="script.js"></script>
+  <script src="calculator.js"></script>
 </body>
 </html>
