@@ -14,6 +14,10 @@ export default {
     }
 
     url.pathname = `/${siteDirectory}${url.pathname}`;
+    if (url.pathname.endsWith('.html')) {
+      url.pathname = url.pathname.slice(0, -'.html'.length);
+    }
+
     return env.ASSETS.fetch(new Request(url, request));
   }
 };
