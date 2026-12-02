@@ -26,6 +26,7 @@ The manifest is used by both the build and Worker router. Keep hostnames unique 
 - Edit Pareena Om content and design in `sites/pareena-om/`.
 - Each site has its own canonical URL, search/social metadata, `robots.txt`, and XML sitemap. Keep those files aligned with the hostname in `sites.json` when adding or moving a site.
 - Both sites open the home loan EMI calculator in an in-place modal; the matching `home-loan-emi-calculator.html` pages are also available directly. The client-side calculator estimates monthly reducing-balance EMI at a fixed annual rate; it does not include lender fees, rate changes, taxes or prepayments.
+- The Home4You homepage shows recent M3M videos, the Pareena Om microsite shows recent Pareena Om videos, and `sites/home4you/videos.html` filters the latest channel feed by project. `src/worker.js` exposes the YouTube Atom feed on each configured hostname; the video page also embeds the channel uploads playlist for the complete archive. Feed results are cached briefly, so new uploads appear without editing site content.
 - Add only verified project facts, photos that are authorized for publication, and availability that has been checked. The project cards and enquiry pages are not inventory guarantees; verify project documents, regulatory status, prices, terms and availability before advertising or transacting.
 - Enquiry forms open WhatsApp and do not store submissions. The configured contact is +91 76785 87078.
 
@@ -39,6 +40,8 @@ npm run build
 npm run deploy
 ```
 
-`npm run build` validates `sites.json` and writes each site to its configured subdirectory in `dist/`. `npm run deploy` deploys the Worker and all site assets. Cloudflare Workers Builds is connected to this repository's `main` branch and uses these build and deploy commands; pushing a change to `main` triggers the production deployment.
+`npm run build` validates `sites.json` and writes each site to its configured subdirectory in `dist/`. `npm run deploy` deploys the Worker and all site assets. To deploy automatically from Git, configure Cloudflare Workers Builds for the `main` branch with these build and deploy commands, then confirm a successful deployment in the Cloudflare dashboard.
+
+The YouTube feed proxy uses the public channel ID `UCVWpviDhxAk54zZ2i5H0DqA`; update it in `src/worker.js` if the channel changes.
 
 Test a local build with `npm run build`. The production hostnames currently configured in the manifest are `home4you.in`, `www.home4you.in` and `pareenaom.home4you.in`.

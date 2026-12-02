@@ -23,6 +23,7 @@
   <link rel="preconnect" href="https://images.unsplash.com">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="calculator.css">
+  <link rel="stylesheet" href="videos.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -69,6 +70,7 @@
     <nav class="nav">
       <a href="#dwarka-expressway">Dwarka Expressway</a>
       <a href="#projects">Projects</a>
+      <a href="#videos">Videos</a>
       <a href="#services">Services</a>
       <a href="#approach">About</a>
       <a href="#contact">Contact</a>
@@ -131,6 +133,26 @@
             <img src="m3m-capital-listing-image.webp" alt="M3M Capital project image" loading="eager" decoding="async">
             <span>PROJECT IMAGE · M3M CAPITAL · SECTOR 113</span>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="video-section" id="videos" data-video-gallery data-video-category="m3m" data-video-limit="3">
+      <div class="section-wrap">
+        <div class="video-heading">
+          <div>
+            <div class="section-kicker">M3M CAPITAL · LATEST VIDEOS</div>
+            <h2>See M3M Capital<br><em>on the ground.</em></h2>
+            <p class="muted">Project updates, property tours and new videos from the Home4You Realty YouTube channel.</p>
+          </div>
+          <a class="video-channel-link" href="videos.html?category=m3m">Explore all videos <span>↗</span></a>
+        </div>
+        <div class="video-grid" data-video-list aria-live="polite">
+          <p class="video-status">Loading the latest M3M Capital videos…</p>
+        </div>
+        <div class="video-social-links">
+          <a href="https://www.youtube.com/@Home4YouRealty" target="_blank" rel="noopener noreferrer">Subscribe to Home4You Realty on YouTube ↗</a>
+          <a href="https://www.instagram.com/home4you.properties/" target="_blank" rel="noopener noreferrer">Follow us on Instagram ↗</a>
         </div>
       </div>
     </section>
@@ -334,6 +356,7 @@
   </dialog>
   <script src="properties.js"></script>
   <script src="script.js"></script>
+  <script src="videos.js"></script>
   <script src="calculator.js"></script>
 </body>
 </html>
