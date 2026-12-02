@@ -24,6 +24,7 @@ The manifest is used by both the build and Worker router. Keep hostnames unique 
 
 - Edit the main brand and Dwarka Expressway project catalogue in `sites/home4you/`.
 - Edit Pareena Om content and design in `sites/pareena-om/`.
+- Each site has its own canonical URL, search/social metadata, `robots.txt`, and XML sitemap. Keep those files aligned with the hostname in `sites.json` when adding or moving a site.
 - Add only verified project facts, photos that are authorized for publication, and availability that has been checked. The project cards and enquiry pages are not inventory guarantees; verify project documents, regulatory status, prices, terms and availability before advertising or transacting.
 - Enquiry forms open WhatsApp and do not store submissions. The configured contact is +91 76785 87078.
 
