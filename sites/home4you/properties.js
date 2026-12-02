@@ -10,7 +10,7 @@ window.propertyListings = [
     propertyTypes: ["2 BHK", "3 BHK", "4 BHK"],
     transactionTypes: ["buy", "sell"],
     highlights: "Residential project enquiry on Dwarka Expressway in Sector 113. Ask for current configurations, pricing and availability.",
-    image: "m3m-capital-listing-image.webp",
+    image: "m3m-capital-project.png",
     isFeatured: true
   },
   {
