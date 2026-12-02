@@ -1,0 +1,21 @@
+{
+  "sites": [
+    {
+      "id": "home4you",
+      "source": "sites/home4you",
+      "output": "home4you",
+      "hosts": [
+        "home4you.in",
+        "www.home4you.in"
+      ]
+    },
+    {
+      "id": "pareena-om",
+      "source": "sites/pareena-om",
+      "output": "pareena-om",
+      "hosts": [
+        "pareenaom.home4you.in"
+      ]
+    }
+  ]
+}

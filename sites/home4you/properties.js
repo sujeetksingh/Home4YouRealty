@@ -1,5 +1,18 @@
 window.propertyListings = [
   {
+    id: "pareena-om-112",
+    name: "Pareena Om",
+    developer: "Pareena",
+    market: "Dwarka Expressway",
+    sector: "Sector 112",
+    category: "apartments",
+    categoryLabel: "Residential apartments",
+    propertyTypes: ["Residential apartments"],
+    transactionTypes: ["buy", "sell", "rent"],
+    highlights: "Residential project enquiry for Sector 112. Ask us to confirm current project details, resale and rental availability.",
+    isFeatured: true
+  },
+  {
     id: "m3m-capital-113",
     name: "M3M Capital",
     developer: "M3M",

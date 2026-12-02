@@ -1,38 +1,46 @@
 const fs = require('node:fs');
 const path = require('node:path');
 
-const outputDirectory = path.join(__dirname, 'dist');
-const siteFiles = [
-  'index.html',
-  'styles.css',
-  'script.js',
-  'properties.js',
-  'home4you-logo.png',
-  'home4you-favicon.svg',
-  'm3m-capital-listing-image.webp',
-  'm3m-antalya-hills-listing-image.png',
-  'm3m-golf-hills-listing-image.png',
-  'm3m-golf-estate-listimage.webp',
-  'M3M Crown.png',
-  'Central park Delphine 104.jpg',
-  'Krisumi 36a.jpg',
-  'Puri diplomatic residences 111.jpg',
-  'Puri Diplomatic Greens 111.webp',
-  'Puri Emerald Bay.jpg',
-  'Sobha city 108.jpg',
-  'Sobha international city 109.png',
-  'Trump towers 65.png',
-  'Emaar DigiHomes.jpg',
-  'Experion Windchants.png',
-  'M3M The Arbour.jpg',
-  'Krisumi.jpeg'
-];
+const root = __dirname;
+const outputDirectory = path.join(root, 'dist');
+const siteManifest = JSON.parse(fs.readFileSync(path.join(root, 'sites.json'), 'utf8'));
+
+function assertSafeRelativePath(value, label) {
+  if (typeof value !== 'string' || value.length === 0 || path.isAbsolute(value) || value.split(/[\\/]/).includes('..')) {
+    throw new Error(`${label} must be a safe relative path.`);
+  }
+}
+
+if (!Array.isArray(siteManifest.sites) || siteManifest.sites.length === 0) {
+  throw new Error('sites.json must define at least one site.');
+}
+
+const hosts = new Set();
+for (const site of siteManifest.sites) {
+  if (!site || typeof site.id !== 'string' || !Array.isArray(site.hosts) || site.hosts.length === 0) {
+    throw new Error('Each site must define an id and at least one hostname.');
+  }
+  assertSafeRelativePath(site.source, `Source for ${site.id}`);
+  assertSafeRelativePath(site.output, `Output for ${site.id}`);
+  if (!fs.existsSync(path.join(root, site.source, 'index.html'))) {
+    throw new Error(`Missing index.html for ${site.id} at ${site.source}.`);
+  }
+  for (const host of site.hosts) {
+    if (typeof host !== 'string' || hosts.has(host.toLowerCase())) {
+      throw new Error(`Missing or duplicate hostname in sites.json: ${host}`);
+    }
+    hosts.add(host.toLowerCase());
+  }
+}
 
 fs.rmSync(outputDirectory, { recursive: true, force: true });
 fs.mkdirSync(outputDirectory, { recursive: true });
 
-for (const file of siteFiles) {
-  const destination = path.join(outputDirectory, file);
+for (const site of siteManifest.sites) {
+  const source = path.join(root, site.source);
+  const destination = path.join(outputDirectory, site.output);
   fs.mkdirSync(path.dirname(destination), { recursive: true });
-  fs.copyFileSync(path.join(__dirname, file), destination);
+  fs.cpSync(source, destination, { recursive: true });
 }
+
+console.log(`Built ${siteManifest.sites.length} sites for ${hosts.size} hostnames in dist/.`);
