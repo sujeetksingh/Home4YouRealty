@@ -1,0 +1,14 @@
+{
+  "name": "home4yourealty",
+  "private": true,
+  "scripts": {
+    "build": "node build-site.js",
+    "deploy": "wrangler deploy"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "4.152.0"
+  }
+}
