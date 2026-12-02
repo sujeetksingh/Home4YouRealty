@@ -28,7 +28,7 @@ This is a static website. It does not include a database, admin dashboard, user 
 Open `index.html` in a browser. Supplied project images load from the repository root; illustrative fallback photos and Google Fonts require an internet connection.
 
 ## Cloudflare Workers deploy
-The static site build copies the public website files into `dist/`; Wrangler deploys that directory as assets for the `home4you-in` Worker. Use Node.js 22 or later. Run `npm ci`, `npm run build`, then `npm run deploy` from an authenticated environment. Cloudflare Workers Builds is connected to `sujeetksingh/Home4YouRealty` on the `main` branch, with `npm run build` as the build command and `npm run deploy` as the deploy command from the repository root. Push changes to `main` to build and deploy the site.
+The static site build copies the public website files into `dist/`; Wrangler deploys that directory as assets for the `home4you-in` Worker. Use Node.js 22 or later. Run `npm ci`, `npm run build`, then `npm run deploy` from an authenticated environment. Cloudflare Workers Builds is connected to `sujeetksingh/Home4YouRealty` on the `main` branch; the Cloudflare GitHub App is restricted to this repository. Use `npm run build` as the build command and `npm run deploy` as the deploy command from the repository root. Push changes to `main` to build and deploy the site.
 
 ## Deploy with Cloudflare Pages (direct upload)
 1. Sign in to Cloudflare and open Workers & Pages.
