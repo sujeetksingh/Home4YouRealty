@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081e45">
+  <meta name="description" content="Estimate monthly home loan EMI, total interest and yearly repayment for a home purchase in Pareena Om Apartment, Sector 112, Gurugram.">
+  <link rel="canonical" href="https://pareenaom.home4you.in/home-loan-emi-calculator.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Home4You Realty">
+  <meta property="og:title" content="Home Loan EMI Calculator | Pareena Om Apartment">
+  <meta property="og:description" content="Estimate monthly EMI, total interest and yearly repayment for a home loan in India.">
+  <meta property="og:url" content="https://pareenaom.home4you.in/home-loan-emi-calculator.html">
+  <title>Home Loan EMI Calculator | Pareena Om Apartment | Home4You Realty</title>
+  <link rel="icon" type="image/svg+xml" href="/home4you-favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="calculator.css">
+  <script src="calculator.js" defer></script>
+</head>
+<body class="calculator-page">
+  <div class="tool-topline">HOME4YOU REALTY <span>·</span> PAREENA OM APARTMENT · SECTOR 112</div>
+  <header class="tool-header">
+    <a class="tool-brand" href="https://home4you.in/" aria-label="Home4You Realty home">
+      <img src="https://home4you.in/home4you-logo.png" alt="Home4You Realty" width="1151" height="768">
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="/">Pareena Om Apartment</a>
+      <a href="https://home4you.in/">Home4You Realty</a>
+      <a class="tool-header-cta" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I%20have%20a%20home%20loan%20EMI%20question%20for%20Pareena%20Om%20Apartment." target="_blank" rel="noopener noreferrer">Ask us on WhatsApp ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="tool-intro">
+      <a class="tool-back-link" href="/">← Back to Pareena Om Apartment</a>
+      <p class="tool-eyebrow">PLAN YOUR NEXT MOVE · SECTOR 112</p>
+      <h1>Home loan EMI<br><em>calculator.</em></h1>
+      <p class="tool-lead">Estimate your monthly instalment, total interest and repayment schedule as you plan a home purchase in Pareena Om Apartment or elsewhere.</p>
+    </section>
+
+    <section class="calculator-layout" aria-label="Home loan EMI calculator">
+      <form class="calculator-inputs" id="emi-calculator" novalidate>
+        <div class="calculator-panel-heading">
+          <div>
+            <p class="tool-eyebrow">YOUR LOAN DETAILS</p>
+            <h2>Adjust your estimate</h2>
+          </div>
+          <button class="reset-button" type="reset">Reset</button>
+        </div>
+
+        <div class="calculator-field">
+          <div class="field-heading">
+            <label for="loan-amount">Loan amount</label>
+            <div class="number-entry"><span>₹</span><input id="loan-amount" name="loanAmount" type="number" min="100000" max="500000000" step="any" value="7500000" inputmode="numeric" required aria-describedby="loan-amount-help"></div>
+          </div>
+          <input class="calculator-range" id="loan-amount-range" type="range" min="100000" max="500000000" step="100000" value="7500000" aria-label="Loan amount slider">
+          <div class="range-ends"><span>₹1 lakh</span><span>₹50 crore</span></div>
+          <span class="field-help" id="loan-amount-help">Enter an amount between ₹1 lakh and ₹50 crore.</span>
+        </div>
+
+        <div class="calculator-field">
+          <div class="field-heading">
+            <label for="interest-rate">Annual interest rate</label>
+            <div class="number-entry"><input id="interest-rate" name="interestRate" type="number" min="0" max="25" step="0.01" value="8.5" inputmode="decimal" required aria-describedby="interest-rate-help"><span>%</span></div>
+          </div>
+          <input class="calculator-range" id="interest-rate-range" type="range" min="0" max="25" step="0.01" value="8.5" aria-label="Annual interest rate slider">
+          <div class="range-ends"><span>0%</span><span>25%</span></div>
+          <span class="field-help" id="interest-rate-help">Use the annual rate quoted by your lender.</span>
+        </div>
+
+        <div class="calculator-field">
+          <div class="field-heading">
+            <label for="loan-tenure">Loan tenure</label>
+            <div class="number-entry"><input id="loan-tenure" name="loanTenure" type="number" min="1" max="40" step="1" value="20" inputmode="numeric" required aria-describedby="loan-tenure-help"><span>years</span></div>
+          </div>
+          <input class="calculator-range" id="loan-tenure-range" type="range" min="1" max="40" step="1" value="20" aria-label="Loan tenure slider">
+          <div class="range-ends"><span>1 year</span><span>40 years</span></div>
+          <span class="field-help" id="loan-tenure-help">Choose a tenure between 1 and 40 years.</span>
+        </div>
+
+        <p class="calculator-error" id="calculator-error" role="alert" hidden>Check the loan details and enter values within the stated ranges.</p>
+        <p class="calculation-note">This estimate assumes a fixed interest rate and equal monthly payments. Actual lender terms may differ.</p>
+      </form>
+
+      <section class="calculator-results" aria-labelledby="results-heading">
+        <div class="results-heading">
+          <p class="tool-eyebrow">YOUR ESTIMATED REPAYMENT</p>
+          <h2 id="results-heading">Monthly EMI</h2>
+          <output class="emi-amount" id="emi-result" aria-live="polite">—</output>
+          <span class="result-caption">per month</span>
+        </div>
+        <div class="result-stats">
+          <div><span>Principal amount</span><strong id="principal-result">—</strong></div>
+          <div><span>Total interest</span><strong id="interest-result">—</strong></div>
+          <div><span>Total payment</span><strong id="total-result">—</strong></div>
+        </div>
+        <div class="repayment-breakdown">
+          <div class="breakdown-heading"><span>Repayment breakdown</span><span id="breakdown-percent">—</span></div>
+          <div class="breakdown-bar" role="img" aria-label="Principal and interest share of total repayment">
+            <span class="breakdown-principal" id="principal-bar"></span>
+            <span class="breakdown-interest" id="interest-bar"></span>
+          </div>
+          <div class="breakdown-legend">
+            <span><i class="legend-principal"></i>Principal</span>
+            <span><i class="legend-interest"></i>Interest</span>
+          </div>
+        </div>
+        <p class="results-disclaimer">Illustrative estimate only—not a loan offer, approval or quote. Confirm rates, fees and repayment terms with your lender.</p>
+      </section>
+    </section>
+
+    <section class="schedule-section" aria-labelledby="schedule-heading">
+      <div class="schedule-heading">
+        <div>
+          <p class="tool-eyebrow">PAYMENT PROJECTION</p>
+          <h2 id="schedule-heading">Year-by-year repayment</h2>
+        </div>
+        <p>See how each year’s payments are split between principal and interest.</p>
+      </div>
+      <div class="schedule-table-wrap">
+        <table class="schedule-table">
+          <thead><tr><th scope="col">Year</th><th scope="col">Principal paid</th><th scope="col">Interest paid</th><th scope="col">Balance remaining</th></tr></thead>
+          <tbody id="schedule-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="formula-section">
+      <div>
+        <p class="tool-eyebrow">HOW IT IS ESTIMATED</p>
+        <h2>A clear estimate.<br><em>No surprises.</em></h2>
+      </div>
+      <div class="formula-copy">
+        <p>For a monthly reducing-balance loan, the EMI is calculated from your principal, monthly interest rate and number of monthly instalments.</p>
+        <p class="formula">EMI = P × r × (1 + r)<sup>n</sup> ÷ ((1 + r)<sup>n</sup> − 1)</p>
+        <p><strong>P</strong> is the loan principal, <strong>r</strong> is the annual percentage rate divided by 1,200, and <strong>n</strong> is the number of monthly instalments. At 0% interest, the principal is divided evenly over the tenure.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="tool-footer">
+    <a class="tool-brand" href="https://home4you.in/" aria-label="Home4You Realty home"><img src="https://home4you.in/home4you-logo.png" alt="Home4You Realty" width="1151" height="768" loading="lazy"></a>
+    <p>Independent property guidance · Pareena Om Apartment · Sector 112</p>
+    <a href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I%20have%20a%20home%20loan%20EMI%20question%20for%20Pareena%20Om%20Apartment." target="_blank" rel="noopener noreferrer">Questions? Talk to Home4You ↗</a>
+  </footer>
+</body>
+</html>
