@@ -63,7 +63,7 @@ function renderPropertyCard(listing) {
   const photoTag = isCategory ? 'PROPERTY SEARCH' : hasProjectImage ? 'PROJECT IMAGE' : 'ILLUSTRATIVE PHOTO';
   const locationTag = isCategory || !listing.sector ? '' : `<span class="photo-number">${escapeHtml(listing.sector)}</span>`;
   const metadata = isCategory ? 'PROPERTY SEARCH · GURUGRAM' : `${escapeHtml(listing.developer)} <span>·</span> ${escapeHtml(listing.market)}`;
-  const action = isCategory ? 'Share your requirements' : listing.micrositeUrl ? 'Explore Pareena Om' : 'Ask about this project';
+  const action = isCategory ? 'Share your requirements' : listing.micrositeUrl ? 'Explore Pareena Om Apartment' : 'Ask about this project';
   const link = listing.micrositeUrl ? escapeHtml(listing.micrositeUrl) : enquiryLink(listing);
   const linkTarget = listing.micrositeUrl ? '' : ' target="_blank" rel="noopener"';
   const imageAlt = isCategory || hasProjectImage

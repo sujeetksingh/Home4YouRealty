@@ -4,7 +4,7 @@ form.addEventListener('submit', event => {
   event.preventDefault();
   const details = new FormData(form);
   const lines = [
-    'Hi Home4You Realty, I have a Pareena Om enquiry:',
+    'Hi Home4You Realty, I have a Pareena Om Apartment enquiry:',
     `Requirement: ${details.get('intent')}`,
     `Budget / expected value: ${details.get('budget') || 'Not specified'}`,
     `Configuration / timing / unit details: ${details.get('requirements') || 'Not specified'}`,

@@ -303,7 +303,7 @@ window.propertyListings = [
   },
   {
     id: "pareena-om-112",
-    name: "Pareena Om",
+    name: "Pareena Om Apartment",
     developer: "Pareena",
     market: "Dwarka Expressway",
     sector: "Sector 112",
@@ -311,7 +311,7 @@ window.propertyListings = [
     categoryLabel: "Residential apartments",
     propertyTypes: ["Residential apartments"],
     transactionTypes: ["buy", "sell", "rent"],
-    highlights: "Sector 112 resale and rental enquiries. Ask for options verified for your requirements.",
+    highlights: "Sector 112 apartment resale and rental enquiries. Ask for options verified for your requirements.",
     micrositeUrl: "https://pareenaom.home4you.in/",
     isFeatured: false
   }
