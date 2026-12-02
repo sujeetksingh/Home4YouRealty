@@ -21,11 +21,15 @@
       const id = getText(entry, 'videoId', 'http://www.youtube.com/xml/schemas/2015');
       const title = getText(entry, 'title');
       if (!/^[\w-]{11}$/.test(id) || !title) return null;
+      const thumbnail = entry.getElementsByTagNameNS('http://search.yahoo.com/mrss/', 'thumbnail')[0]?.getAttribute('url') || '';
+      if (!/^https:\/\/(?:i\d*\.)?ytimg\.com\//i.test(thumbnail)) return null;
+      const thumbnailUrl = new URL(thumbnail);
       const description = getText(entry, 'description', 'http://search.yahoo.com/mrss/');
       const published = getText(entry, 'published');
       return {
         id,
         title,
+        thumbnail: thumbnailUrl.href,
         description,
         published,
         timestamp: Date.parse(published) || 0
@@ -51,7 +55,7 @@
 
   const renderCard = video => `<article class="video-card">
     <div class="video-thumbnail">
-      <img src="https://i.ytimg.com/vi/${video.id}/hqdefault.jpg" alt="" loading="lazy" decoding="async">
+      <img src="${video.thumbnail}" alt="" loading="lazy" decoding="async">
       <button class="video-play" type="button" data-play-video="${video.id}" aria-label="Play ${video.title.replace(/[&<>"']/g, '')}">
         <span aria-hidden="true">▶</span>
         <span class="video-play-label">Play video</span>
@@ -83,6 +87,7 @@
         frame.referrerPolicy = 'strict-origin-when-cross-origin';
         frame.allowFullscreen = true;
         frame.loading = 'lazy';
+        button.parentElement.classList.add('is-playing');
         button.parentElement.replaceChildren(frame);
       });
     });
