@@ -63,7 +63,9 @@ function renderPropertyCard(listing) {
   const photoTag = isCategory ? 'PROPERTY SEARCH' : hasProjectImage ? 'PROJECT IMAGE' : 'ILLUSTRATIVE PHOTO';
   const locationTag = isCategory || !listing.sector ? '' : `<span class="photo-number">${escapeHtml(listing.sector)}</span>`;
   const metadata = isCategory ? 'PROPERTY SEARCH · GURUGRAM' : `${escapeHtml(listing.developer)} <span>·</span> ${escapeHtml(listing.market)}`;
-  const action = isCategory ? 'Share your requirements' : 'Ask about this project';
+  const action = isCategory ? 'Share your requirements' : listing.micrositeUrl ? 'Explore Pareena Om' : 'Ask about this project';
+  const link = listing.micrositeUrl ? escapeHtml(listing.micrositeUrl) : enquiryLink(listing);
+  const linkTarget = listing.micrositeUrl ? '' : ' target="_blank" rel="noopener"';
   const imageAlt = isCategory || hasProjectImage
     ? `${listing.name} project image`
     : `Illustrative property photo, not a photo of ${listing.name}`;
@@ -79,7 +81,7 @@ function renderPropertyCard(listing) {
       <h3>${escapeHtml(listing.name)}</h3>
       <p>${escapeHtml(listing.highlights)}</p>
       <div class="property-specs">${typeList}</div>
-      <a class="card-link" href="${enquiryLink(listing)}" target="_blank" rel="noopener">${action} <span>↗</span></a>
+      <a class="card-link" href="${link}"${linkTarget}>${action} <span>↗</span></a>
     </div>
   </article>`;
 }
@@ -114,7 +116,9 @@ function renderBuilders(developer = 'all') {
 }
 
 function renderDwarkaProjects() {
-  const projects = propertyListings.filter(listing => !listing.recordType && listing.market === 'Dwarka Expressway');
+  const projects = propertyListings
+    .filter(listing => !listing.recordType && listing.market === 'Dwarka Expressway')
+    .sort((left, right) => Number(Boolean(left.micrositeUrl)) - Number(Boolean(right.micrositeUrl)));
   corridorProjectGrid.innerHTML = projects.map(renderPropertyCard).join('');
 }
 

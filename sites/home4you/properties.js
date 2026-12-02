@@ -1,18 +1,5 @@
 window.propertyListings = [
   {
-    id: "pareena-om-112",
-    name: "Pareena Om",
-    developer: "Pareena",
-    market: "Dwarka Expressway",
-    sector: "Sector 112",
-    category: "apartments",
-    categoryLabel: "Residential apartments",
-    propertyTypes: ["Residential apartments"],
-    transactionTypes: ["buy", "sell", "rent"],
-    highlights: "Residential project enquiry for Sector 112. Ask us to confirm current project details, resale and rental availability.",
-    isFeatured: true
-  },
-  {
     id: "m3m-capital-113",
     name: "M3M Capital",
     developer: "M3M",
@@ -312,6 +299,20 @@ window.propertyListings = [
     transactionTypes: ["buy", "sell", "rent"],
     highlights: "Share preferred sector, area, team size and fit-out needs. Ask us to confirm current lease or purchase options.",
     image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80",
+    isFeatured: false
+  },
+  {
+    id: "pareena-om-112",
+    name: "Pareena Om",
+    developer: "Pareena",
+    market: "Dwarka Expressway",
+    sector: "Sector 112",
+    category: "apartments",
+    categoryLabel: "Residential apartments",
+    propertyTypes: ["Residential apartments"],
+    transactionTypes: ["buy", "sell", "rent"],
+    highlights: "Sector 112 resale and rental enquiries. Ask for options verified for your requirements.",
+    micrositeUrl: "https://pareenaom.home4you.in/",
     isFeatured: false
   }
 ];
