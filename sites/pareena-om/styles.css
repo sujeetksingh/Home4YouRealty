@@ -111,3 +111,19 @@ h2{font-size:clamp(34px,4vw,48px);line-height:1.22;letter-spacing:-.7px;margin-b
 .enquiry-card input:focus,.enquiry-card select:focus,.enquiry-card textarea:focus{outline:2px solid #98783f;outline-offset:1px}
 @media(max-width:850px){.availability{padding:68px 0 72px}.availability-grid{grid-template-columns:1fr 1fr}.availability-owner{grid-column:1/-1}.owner-process{grid-template-columns:1fr;gap:32px}}
 @media(max-width:650px){.availability-heading{align-items:flex-start;flex-direction:column;gap:14px}.availability-grid{grid-template-columns:1fr}.availability-card,.availability-owner{grid-column:auto;min-height:0;padding:22px}.availability-card>a{margin-top:3px}.availability-status{white-space:normal}.owner-steps li{grid-template-columns:30px 1fr;gap:10px}.owner-process .button{width:100%;text-align:center}}
+.menu-toggle{display:none}
+.menu-toggle:focus-visible,.site-header nav a:focus-visible,.site-header nav button:focus-visible{outline:2px solid #98783f;outline-offset:3px}
+@media(max-width:900px){
+  .site-header{position:relative;z-index:10;min-height:74px;height:auto;padding:10px 6%;align-items:center}
+  .menu-toggle{width:44px;height:44px;display:grid;align-content:center;justify-items:center;gap:5px;padding:9px;border:1px solid var(--line);border-radius:3px;background:var(--white);cursor:pointer}
+  .menu-toggle span{width:19px;height:2px;background:var(--ink);transition:transform .2s,opacity .2s}
+  .menu-toggle[aria-expanded="true"] span:first-child{transform:translateY(7px) rotate(45deg)}
+  .menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .menu-toggle[aria-expanded="true"] span:last-child{transform:translateY(-7px) rotate(-45deg)}
+  .site-header nav,.site-header nav[aria-label="Main navigation"]{position:absolute;top:100%;left:0;right:0;z-index:11;display:none;max-width:none;flex-direction:column;align-items:stretch;gap:0;padding:10px 6% 20px;border-bottom:1px solid var(--line);background:var(--paper);box-shadow:0 12px 18px #00000012;font-size:13px}
+  .site-header nav.open{display:flex}
+  .site-header nav a{min-height:44px;display:flex;align-items:center;padding:10px 0}
+  .site-header nav .calculator-nav{min-height:44px;margin:6px 0;text-align:center}
+  .site-header nav .header-cta{justify-content:center;margin-top:6px;padding:13px 17px}
+}
+@media(prefers-reduced-motion:reduce){.menu-toggle span{transition:none}}
