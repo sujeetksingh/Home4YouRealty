@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0F2742">
-  <title>Dubai Apartments & Studios for Indian Buyers | Home4You Realty</title>
-  <meta name="description" content="Buy studios and apartments in Dubai: Downtown, Dubai Marina, Business Bay, JVC, Dubai Hills and Creek Harbour. Guidance for buyers from India on payment plans, fees and registration.">
+  <title>Dubai Apartments, Studios & Villas for Indian Buyers | Home4You Realty</title>
+  <meta name="description" content="Buy studios, apartments and villas in Dubai with rental income of up to 8–12% in some communities. Projects from Emaar, DAMAC, Nakheel, Sobha and more, with guidance for buyers from India.">
   <link rel="canonical" href="https://home4you.in/dubai">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Home4You Realty">
-  <meta property="og:title" content="Dubai Apartments & Studios for Indian Buyers | Home4You Realty">
-  <meta property="og:description" content="Buy studios and apartments in Dubai: Downtown, Dubai Marina, Business Bay, JVC, Dubai Hills and Creek Harbour. Guidance for buyers from India on payment plans, fees and registration.">
+  <meta property="og:title" content="Dubai Apartments, Studios & Villas for Indian Buyers | Home4You Realty">
+  <meta property="og:description" content="Buy studios, apartments and villas in Dubai with rental income of up to 8–12% in some communities. Projects from Emaar, DAMAC, Nakheel, Sobha and more, with guidance for buyers from India.">
   <meta property="og:url" content="https://home4you.in/dubai">
   <meta property="og:image" content="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&amp;fit=crop&amp;w=1200&amp;q=75">
   <meta name="twitter:card" content="summary_large_image">
@@ -42,19 +42,67 @@
       <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&amp;fit=crop&amp;w=2000&amp;q=75" alt="" fetchpriority="high">
       <div class="wrap">
         <div class="crumbs"><a href="/">Home</a> / Dubai projects</div>
-        <div class="kicker" style="color:#C9A46A">Dubai · Apartments &amp; studios</div>
-        <h1>Apartments &amp; studios <em>in Dubai.</em></h1>
-        <p>We help buyers from India own property in Dubai, from a first studio to a family apartment. We shortlist freehold projects, explain payment plans and fees, and stay with you through registration and handover.</p>
-        <div class="slide-actions"><a class="btn btn-gold" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I%20want%20to%20buy%20property%20in%20Dubai.%20My%20budget%20is%3A%20" target="_blank" rel="noopener">Get Dubai options</a><a class="btn btn-ghost" href="#areas">Browse areas</a></div>
+        <div class="kicker" style="color:#C9A46A">Dubai · Apartments, studios &amp; villas</div>
+        <h1>Apartments, studios &amp; villas <em>in Dubai.</em></h1>
+        <p>We help buyers from India own property in Dubai, from a first studio to a family villa. We shortlist freehold projects, explain payment plans and fees, and stay with you through registration and handover.</p>
+        <div class="slide-actions"><a class="btn btn-gold" href="#budget">Set your budget</a><a class="btn btn-ghost" href="#enquiry">Send an enquiry</a></div>
       </div>
     </section>
-    <div class="wrap"><div class="stat-row"><div><b>Freehold ownership</b><span>Foreign nationals can buy in designated freehold areas</span></div><div><b>No annual property tax</b><span>A one-time 4% DLD transfer fee applies on purchase</span></div><div><b>Payment plans</b><span>Many off-plan projects take staged payments during construction</span></div><div><b>Golden Visa</b><span>Property of AED 2 million or more may qualify, subject to current rules</span></div></div></div>
-    <section class="pg-section" id="areas">
+    <div class="wrap"><div class="stat-row"><div><b>Rental income up to 8–12%</b><span>Gross yields seen in some communities; varies, not guaranteed</span></div><div><b>Freehold ownership</b><span>Foreign nationals can buy in designated freehold areas</span></div><div><b>No annual property tax</b><span>A one-time 4% DLD transfer fee applies on purchase</span></div><div><b>Golden Visa</b><span>Property of AED 2 million or more may qualify, subject to current rules</span></div></div></div>
+    <section class="pg-section" id="budget">
       <div class="wrap">
         <div class="pg-head"><div>
-          <div class="kicker">Dubai flats &amp; studios</div>
+          <div class="kicker">Step 1 · Your budget</div>
+          <h2>What’s your budget <em>in Dubai?</em></h2>
+          <p>Set your price range, then choose what you want to buy. Your budget is added to the WhatsApp message automatically, so we can reply with projects that fit.</p>
+        </div></div>
+        <div class="budget-box">
+          <div class="budget-top">
+            <span class="budget-label">Budget range</span>
+            <output class="budget-value" id="budget-value" aria-live="polite">AED 750K – AED 2M</output>
+          </div>
+          <div class="range-dual">
+            <div class="range-track"><div class="range-fill" id="range-fill"></div></div>
+            <input type="range" id="budget-min" min="0" max="11" step="1" value="2" aria-label="Minimum budget">
+            <input type="range" id="budget-max" min="0" max="11" step="1" value="5" aria-label="Maximum budget">
+          </div>
+          <div class="range-scale"><span>AED 300K</span><span>AED 2M</span><span>AED 5M</span><span>AED 20M+</span></div>
+        </div>
+        <div class="kicker" style="margin-top:44px">Step 2 · What you want to buy</div>
+        <div class="cat-grid">
+          <article class="cat">
+            <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F2742" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m11 12 9-9M16 7l3 3M14 9l2 2"/></svg></div>
+            <h3>Studio apartments</h3>
+            <p>Open-plan living with a kitchenette and bathroom. The lowest entry price in Dubai, and easy to rent out.</p>
+            <a class="btn btn-dark btn-sm" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I%20am%20interested%20in%20Studio%20apartments%20in%20Dubai." data-wa-topic="Studio apartments" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+          </article>
+          <article class="cat">
+            <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F2742" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/><path d="M2 13a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v5H2z"/><path d="M5 18v2M19 18v2"/></svg></div>
+            <h3>1–3 bedroom apartments</h3>
+            <p>For families, or for longer-term rental income. Many come with pools, gyms and covered parking.</p>
+            <a class="btn btn-dark btn-sm" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I%20am%20interested%20in%201%E2%80%933%20bedroom%20apartments%20in%20Dubai." data-wa-topic="1–3 bedroom apartments" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+          </article>
+          <article class="cat">
+            <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F2742" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div>
+            <h3>Villas &amp; townhouses</h3>
+            <p>Private homes with gardens in gated communities such as Dubai Hills, Arabian Ranches and DAMAC Hills.</p>
+            <a class="btn btn-dark btn-sm" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I%20am%20interested%20in%20Villas%20%26%20townhouses%20in%20Dubai." data-wa-topic="Villas &amp; townhouses" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+          </article>
+          <article class="cat">
+            <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F2742" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg></div>
+            <h3>Ready or off-plan</h3>
+            <p>Ready homes can be rented out immediately. Off-plan homes are paid in stages and handed over when complete.</p>
+            <div class="cat-actions"><a class="btn btn-dark btn-sm" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I%20am%20interested%20in%20a%20ready%20home%20in%20Dubai." data-wa-topic="Ready-to-move property" target="_blank" rel="noopener">Ready</a><a class="btn btn-line btn-sm" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I%20am%20interested%20in%20off-plan%20property%20in%20Dubai." data-wa-topic="Off-plan property (payment plan)" target="_blank" rel="noopener">Off-plan</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="pg-section alt" id="areas">
+      <div class="wrap">
+        <div class="pg-head"><div>
+          <div class="kicker">Dubai communities</div>
           <h2>Where our clients <em>buy in Dubai.</em></h2>
-          <p>Popular communities for studios and apartments. Tell us your budget and whether you want a ready home or off-plan, and we’ll send current projects with prices and payment plans.</p>
+          <p>Popular communities for studios, apartments and villas. Tap any of them to ask for current projects within your budget.</p>
         </div></div>
         <div class="cards">
           <article class="card">
@@ -64,7 +112,7 @@
               <h3>Downtown Dubai</h3>
               <p>Apartments around Burj Khalifa and Dubai Mall: the city’s best-known address, popular with tenants and short-stay guests.</p>
               <ul class="chips"><li>Studios</li><li>1 BR</li><li>2 BR</li><li>3 BR</li></ul>
-              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20please%20share%20current%20Dubai%20options%20in%20Downtown%20Dubai%20(studio%20%2F%20apartment)." target="_blank" rel="noopener">Ask for current projects <span>→</span></a>
+              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I'm%20interested%20in%20Dubai%20property%3A%20Downtown%20Dubai." data-wa-topic="Downtown Dubai" target="_blank" rel="noopener">Ask for current projects <span>→</span></a>
             </div>
           </article>
           <article class="card">
@@ -74,67 +122,126 @@
               <h3>Dubai Marina</h3>
               <p>Waterfront towers with a promenade, beach and metro nearby. A classic choice for first-time Dubai buyers.</p>
               <ul class="chips"><li>Studios</li><li>1 BR</li><li>2 BR</li><li>Sea view</li></ul>
-              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20please%20share%20current%20Dubai%20options%20in%20Dubai%20Marina%20(studio%20%2F%20apartment)." target="_blank" rel="noopener">Ask for current projects <span>→</span></a>
+              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I'm%20interested%20in%20Dubai%20property%3A%20Dubai%20Marina." data-wa-topic="Dubai Marina" target="_blank" rel="noopener">Ask for current projects <span>→</span></a>
             </div>
           </article>
           <article class="card">
-            <div class="card-media"><img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&amp;fit=crop&amp;w=900&amp;q=75" alt="Illustrative apartment interior for Business Bay" loading="lazy" decoding="async"><span class="card-tag">ILLUSTRATIVE INTERIOR</span></div>
+            <div class="card-media"><img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&amp;fit=crop&amp;w=900&amp;q=75" alt="Illustrative photo for Business Bay" loading="lazy" decoding="async"><span class="card-tag">ILLUSTRATIVE INTERIOR</span></div>
             <div class="card-body">
               <div class="card-meta">Studio · 1–2 bedroom</div>
               <h3>Business Bay</h3>
               <p>Next to Downtown along Dubai Canal. A popular area for compact studios and one-bedroom apartments.</p>
               <ul class="chips"><li>Studios</li><li>1 BR</li><li>Canal view</li></ul>
-              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20please%20share%20current%20Dubai%20options%20in%20Business%20Bay%20(studio%20%2F%20apartment)." target="_blank" rel="noopener">Ask for current projects <span>→</span></a>
+              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I'm%20interested%20in%20Dubai%20property%3A%20Business%20Bay." data-wa-topic="Business Bay" target="_blank" rel="noopener">Ask for current projects <span>→</span></a>
             </div>
           </article>
           <article class="card">
-            <div class="card-media"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&amp;fit=crop&amp;w=900&amp;q=75" alt="Illustrative apartment interior for Jumeirah Village Circle (JVC)" loading="lazy" decoding="async"><span class="card-tag">ILLUSTRATIVE INTERIOR</span></div>
+            <div class="card-media"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&amp;fit=crop&amp;w=900&amp;q=75" alt="Illustrative photo for Jumeirah Village Circle (JVC)" loading="lazy" decoding="async"><span class="card-tag">ILLUSTRATIVE INTERIOR</span></div>
             <div class="card-body">
               <div class="card-meta">Studio · 1–2 bedroom</div>
               <h3>Jumeirah Village Circle (JVC)</h3>
               <p>A family-friendly community of mid-rise buildings and a popular entry point for buying a studio in Dubai.</p>
               <ul class="chips"><li>Studios</li><li>1 BR</li><li>Off-plan</li></ul>
-              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20please%20share%20current%20Dubai%20options%20in%20Jumeirah%20Village%20Circle%20(JVC)%20(studio%20%2F%20apartment)." target="_blank" rel="noopener">Ask for current projects <span>→</span></a>
+              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I'm%20interested%20in%20Dubai%20property%3A%20Jumeirah%20Village%20Circle%20(JVC)." data-wa-topic="Jumeirah Village Circle (JVC)" target="_blank" rel="noopener">Ask for current projects <span>→</span></a>
             </div>
           </article>
           <article class="card">
-            <div class="card-media"><img src="https://images.unsplash.com/photo-1586105251261-72a756497a11?auto=format&amp;fit=crop&amp;w=900&amp;q=75" alt="Illustrative apartment interior for Dubai Hills Estate" loading="lazy" decoding="async"><span class="card-tag">ILLUSTRATIVE INTERIOR</span></div>
+            <div class="card-media"><img src="https://images.unsplash.com/photo-1586105251261-72a756497a11?auto=format&amp;fit=crop&amp;w=900&amp;q=75" alt="Illustrative photo for Dubai Hills Estate" loading="lazy" decoding="async"><span class="card-tag">ILLUSTRATIVE INTERIOR</span></div>
             <div class="card-body">
-              <div class="card-meta">1–3 bedroom</div>
+              <div class="card-meta">Apartments · Villas</div>
               <h3>Dubai Hills Estate</h3>
-              <p>A green master community with parks, a golf course and Dubai Hills Mall, suited to families buying larger apartments.</p>
-              <ul class="chips"><li>1 BR</li><li>2 BR</li><li>3 BR</li></ul>
-              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20please%20share%20current%20Dubai%20options%20in%20Dubai%20Hills%20Estate%20(studio%20%2F%20apartment)." target="_blank" rel="noopener">Ask for current projects <span>→</span></a>
+              <p>A green master community with parks, a golf course and Dubai Hills Mall, with apartments, townhouses and villas.</p>
+              <ul class="chips"><li>1–3 BR</li><li>Townhouses</li><li>Villas</li></ul>
+              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I'm%20interested%20in%20Dubai%20property%3A%20Dubai%20Hills%20Estate." data-wa-topic="Dubai Hills Estate" target="_blank" rel="noopener">Ask for current projects <span>→</span></a>
             </div>
           </article>
           <article class="card">
-            <div class="card-media"><img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&amp;fit=crop&amp;w=900&amp;q=75" alt="Illustrative apartment interior for Dubai Creek Harbour" loading="lazy" decoding="async"><span class="card-tag">ILLUSTRATIVE INTERIOR</span></div>
+            <div class="card-media"><img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&amp;fit=crop&amp;w=900&amp;q=75" alt="Illustrative photo for Dubai Creek Harbour" loading="lazy" decoding="async"><span class="card-tag">ILLUSTRATIVE INTERIOR</span></div>
             <div class="card-body">
               <div class="card-meta">Studio · 1–3 bedroom</div>
               <h3>Dubai Creek Harbour</h3>
               <p>A waterfront district by the creek and wildlife sanctuary, with many new launches on developer payment plans.</p>
               <ul class="chips"><li>Off-plan</li><li>Payment plans</li><li>1–3 BR</li></ul>
-              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20please%20share%20current%20Dubai%20options%20in%20Dubai%20Creek%20Harbour%20(studio%20%2F%20apartment)." target="_blank" rel="noopener">Ask for current projects <span>→</span></a>
+              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I'm%20interested%20in%20Dubai%20property%3A%20Dubai%20Creek%20Harbour." data-wa-topic="Dubai Creek Harbour" target="_blank" rel="noopener">Ask for current projects <span>→</span></a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media"><img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&amp;fit=crop&amp;w=900&amp;q=75" alt="Illustrative photo for Arabian Ranches" loading="lazy" decoding="async"><span class="card-tag">ILLUSTRATIVE PHOTO</span></div>
+            <div class="card-body">
+              <div class="card-meta">Villas · Townhouses</div>
+              <h3>Arabian Ranches</h3>
+              <p>An established villa community with schools, a golf club and parks. A favourite with families moving to Dubai.</p>
+              <ul class="chips"><li>3–5 BR villas</li><li>Townhouses</li><li>Ready</li></ul>
+              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I'm%20interested%20in%20Dubai%20property%3A%20Arabian%20Ranches." data-wa-topic="Arabian Ranches" target="_blank" rel="noopener">Ask for current projects <span>→</span></a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media"><img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&amp;fit=crop&amp;w=900&amp;q=75" alt="Illustrative photo for Palm Jumeirah" loading="lazy" decoding="async"><span class="card-tag">ILLUSTRATIVE PHOTO</span></div>
+            <div class="card-body">
+              <div class="card-meta">Apartments · Villas</div>
+              <h3>Palm Jumeirah</h3>
+              <p>Dubai’s iconic island, with beachfront apartments and signature villas at the top of the market.</p>
+              <ul class="chips"><li>Beachfront</li><li>Apartments</li><li>Villas</li></ul>
+              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I'm%20interested%20in%20Dubai%20property%3A%20Palm%20Jumeirah." data-wa-topic="Palm Jumeirah" target="_blank" rel="noopener">Ask for current projects <span>→</span></a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media"><img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&amp;fit=crop&amp;w=900&amp;q=75" alt="Illustrative photo for DAMAC Hills" loading="lazy" decoding="async"><span class="card-tag">ILLUSTRATIVE PHOTO</span></div>
+            <div class="card-body">
+              <div class="card-meta">Villas · Townhouses · Apartments</div>
+              <h3>DAMAC Hills</h3>
+              <p>A golf-course community with villas, townhouses and apartments across a range of budgets.</p>
+              <ul class="chips"><li>Townhouses</li><li>Villas</li><li>Golf view</li></ul>
+              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I'm%20interested%20in%20Dubai%20property%3A%20DAMAC%20Hills." data-wa-topic="DAMAC Hills" target="_blank" rel="noopener">Ask for current projects <span>→</span></a>
             </div>
           </article>
         </div>
-        <p class="note">Interior photos are illustrative. Prices, availability, service charges, fees and visa rules change; confirm current details with the developer before paying. Every Dubai purchase should go through the developer or a RERA-registered broker and be registered with the Dubai Land Department.</p>
+        <p class="note">Photos marked illustrative are not of the named communities. Prices, availability, service charges, fees, rental yields and visa rules change; confirm current details before paying. Every Dubai purchase should go through the developer or a RERA-registered broker and be registered with the Dubai Land Department.</p>
+      </div>
+    </section>
+    <section class="pg-section white dev-section" aria-labelledby="dev-title">
+      <div class="wrap">
+        <div class="pg-head"><div>
+          <div class="kicker">Developers</div>
+          <h2 id="dev-title">Projects from Dubai’s <em>top 20 developers.</em></h2>
+          <p>We help you compare projects from Dubai’s best-known developers. Ask about any developer and we’ll share their current launches and ready homes.</p>
+        </div></div>
+      </div>
+      <div class="marquee" aria-label="Top 20 Dubai developers">
+        <ul class="marquee-track"><li><span class="dev-mark">EP</span>Emaar Properties</li><li><span class="dev-mark">DP</span>DAMAC Properties</li><li><span class="dev-mark">N</span>Nakheel</li><li><span class="dev-mark">M</span>Meraas</li><li><span class="dev-mark">SR</span>Sobha Realty</li><li><span class="dev-mark">DP</span>Dubai Properties</li><li><span class="dev-mark">EP</span>Ellington Properties</li><li><span class="dev-mark">B</span>Binghatti</li><li><span class="dev-mark">AD</span>Azizi Developments</li><li><span class="dev-mark">DP</span>Danube Properties</li><li><span class="dev-mark">O</span>Omniyat</li><li><span class="dev-mark">SG</span>Select Group</li><li><span class="dev-mark">M</span>MAG</li><li><span class="dev-mark">D</span>Deyaar</li><li><span class="dev-mark">UP</span>Union Properties</li><li><span class="dev-mark">M</span>Meydan</li><li><span class="dev-mark">SD</span>Samana Developers</li><li><span class="dev-mark">AP</span>Aldar Properties</li><li><span class="dev-mark">ID</span>Imtiaz Developments</li><li><span class="dev-mark">O1</span>Object 1</li><li aria-hidden="true"><span class="dev-mark">EP</span>Emaar Properties</li><li aria-hidden="true"><span class="dev-mark">DP</span>DAMAC Properties</li><li aria-hidden="true"><span class="dev-mark">N</span>Nakheel</li><li aria-hidden="true"><span class="dev-mark">M</span>Meraas</li><li aria-hidden="true"><span class="dev-mark">SR</span>Sobha Realty</li><li aria-hidden="true"><span class="dev-mark">DP</span>Dubai Properties</li><li aria-hidden="true"><span class="dev-mark">EP</span>Ellington Properties</li><li aria-hidden="true"><span class="dev-mark">B</span>Binghatti</li><li aria-hidden="true"><span class="dev-mark">AD</span>Azizi Developments</li><li aria-hidden="true"><span class="dev-mark">DP</span>Danube Properties</li><li aria-hidden="true"><span class="dev-mark">O</span>Omniyat</li><li aria-hidden="true"><span class="dev-mark">SG</span>Select Group</li><li aria-hidden="true"><span class="dev-mark">M</span>MAG</li><li aria-hidden="true"><span class="dev-mark">D</span>Deyaar</li><li aria-hidden="true"><span class="dev-mark">UP</span>Union Properties</li><li aria-hidden="true"><span class="dev-mark">M</span>Meydan</li><li aria-hidden="true"><span class="dev-mark">SD</span>Samana Developers</li><li aria-hidden="true"><span class="dev-mark">AP</span>Aldar Properties</li><li aria-hidden="true"><span class="dev-mark">ID</span>Imtiaz Developments</li><li aria-hidden="true"><span class="dev-mark">O1</span>Object 1</li></ul>
+      </div>
+    </section>
+    <section class="pg-section alt" id="enquiry">
+      <div class="wrap split form-split">
+        <div>
+          <div class="kicker">Dubai property enquiry</div>
+          <h2>Tell us what <em>you’re looking for.</em></h2>
+          <p>Fill in the details and tap the button. WhatsApp opens with your full enquiry ready to send to Home4You Realty on <strong>+91 76785 87078</strong>.</p>
+          <ul class="ticks">
+            <li>Projects matched to your budget and area</li>
+            <li>Current prices, payment plans and floor plans</li>
+            <li>Video walkthroughs before you decide</li>
+          </ul>
+        </div>
+        <form class="query-form" id="dubai-form" novalidate>
+          <div class="qf-grid">
+            <label>Your name*<input name="name" autocomplete="name" required placeholder="Full name"></label>
+            <label>Mobile / WhatsApp number*<input name="mobile" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+91 98XXX XXXXX"></label>
+            <label>Budget<input name="budget" id="form-budget" placeholder="e.g. AED 750K – AED 2M"></label>
+            <label>Property type<select name="type"><option value="">Any</option><option>Studio</option><option>1 bedroom</option><option>2 bedroom</option><option>3 bedroom</option><option>Villa / townhouse</option></select></label>
+            <label>Location / community<select name="location"><option value="">Not sure yet</option><option>Downtown Dubai</option><option>Dubai Marina</option><option>Business Bay</option><option>Jumeirah Village Circle (JVC)</option><option>Dubai Hills Estate</option><option>Dubai Creek Harbour</option><option>Arabian Ranches</option><option>Palm Jumeirah</option><option>DAMAC Hills</option></select></label>
+            <label>Ready or off-plan<select name="status"><option value="">Either</option><option>Ready to move</option><option>Off-plan (payment plan)</option></select></label>
+            <label>Developer<select name="developer"><option value="">Any developer</option><option>Emaar Properties</option><option>DAMAC Properties</option><option>Nakheel</option><option>Meraas</option><option>Sobha Realty</option><option>Dubai Properties</option><option>Ellington Properties</option><option>Binghatti</option><option>Azizi Developments</option><option>Danube Properties</option><option>Omniyat</option><option>Select Group</option><option>MAG</option><option>Deyaar</option><option>Union Properties</option><option>Meydan</option><option>Samana Developers</option><option>Aldar Properties</option><option>Imtiaz Developments</option><option>Object 1</option></select></label>
+            <label>Project name<input name="project" placeholder="If you have one in mind"></label>
+            <label class="qf-wide">Anything else?<textarea name="notes" rows="3" placeholder="Purpose (living / rental income), timeline, questions"></textarea></label>
+          </div>
+          <p class="qf-error" id="form-error" role="alert" hidden>Please enter your name and a valid mobile number.</p>
+          <button class="btn btn-dark qf-submit" type="submit">Send enquiry on WhatsApp</button>
+          <p class="qf-note">Your details go only to Home4You Realty through WhatsApp.</p>
+        </form>
       </div>
     </section>
     <section class="pg-section white">
-      <div class="wrap">
-        <div class="pg-head"><div>
-          <div class="kicker">What you can buy</div>
-          <h2>Studio or apartment? <em>Ready or off-plan?</em></h2>
-        </div></div>
-        <div class="feature-list">
-          <div class="feature"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F2742" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m11 12 9-9M16 7l3 3M14 9l2 2"/></svg></div><h3>Studio apartments</h3><p>Open-plan living with a kitchenette and bathroom. The lowest entry price in Dubai, and easy to rent out.</p></div>
-          <div class="feature"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F2742" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/><path d="M2 13a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v5H2z"/><path d="M5 18v2M19 18v2"/></svg></div><h3>1–3 bedroom apartments</h3><p>For families, or for longer-term rental income. Many come with pools, gyms and covered parking.</p></div>
-          <div class="feature"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F2742" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg></div><h3>Ready vs off-plan</h3><p>Ready homes can be rented out immediately. Off-plan homes are paid in stages and handed over when complete.</p></div>
-        </div>
-      </div>
-    </section>
-    <section class="pg-section alt">
       <div class="wrap">
         <div class="pg-head"><div>
           <div class="kicker">How buying works</div>
@@ -147,7 +254,7 @@
           <li><b>Agreement &amp; payment</b><span>Sale agreement signed, payments made by bank transfer as per the plan.</span></li>
           <li><b>Registration &amp; handover</b><span>Registered with the Dubai Land Department: Oqood for off-plan, title deed when ready.</span></li>
         </ol>
-        <p class="note"><strong>For buyers from India:</strong> money for a Dubai purchase is sent through your bank under RBI’s Liberalised Remittance Scheme (currently up to USD 250,000 per person per financial year). Speak to your CA about tax on rental income and capital gains.</p>
+        <p class="note"><strong>For buyers from India:</strong> money for a Dubai purchase is sent through your bank under RBI’s Liberalised Remittance Scheme (currently up to USD 250,000 per person per financial year). Speak to your CA about tax on rental income and capital gains. Rental income figures are gross estimates for some communities and are not guaranteed.</p>
       </div>
     </section>
     <section class="cta-band" id="contact" aria-labelledby="contact-title">
@@ -185,5 +292,6 @@
     <a class="back-top" href="#top">BACK TO TOP ↑</a>
   </footer>
   <script src="/site.js"></script>
+  <script src="/dubai.js"></script>
 </body>
 </html>
