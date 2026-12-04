@@ -16,26 +16,6 @@ const searchInput = document.getElementById('listing-search');
 const leadForm = document.getElementById('lead-form');
 const leadIntent = document.getElementById('lead-intent');
 const corridorProjectGrid = document.getElementById('dwarka-project-grid');
-const heroImage = document.querySelector('.hero-image');
-const carouselDots = [...document.querySelectorAll('.carousel-dot')];
-const carouselToggle = document.querySelector('[data-carousel-toggle]');
-const heroSlides = [
-  {
-    image: 'https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=2200&q=85',
-    description: 'Illustrative city street and skyline'
-  },
-  {
-    image: 'https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=2200&q=85',
-    description: 'Illustrative city skyline at dusk'
-  },
-  {
-    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2200&q=85',
-    description: 'Illustrative commercial buildings'
-  }
-];
-let activeSlide = 0;
-let carouselTimer;
-
 const escapeHtml = value => String(value).replace(/[&<>"']/g, character => ({
   '&': '&amp;',
   '<': '&lt;',
@@ -122,60 +102,10 @@ function renderDwarkaProjects() {
   corridorProjectGrid.innerHTML = projects.map(renderPropertyCard).join('');
 }
 
-function showSlide(index) {
-  activeSlide = (index + heroSlides.length) % heroSlides.length;
-  const slide = heroSlides[activeSlide];
-  heroImage.style.backgroundImage = `url("${slide.image}")`;
-  heroImage.setAttribute('aria-label', slide.description);
-  carouselDots.forEach((dot, dotIndex) => {
-    const isActive = dotIndex === activeSlide;
-    dot.classList.toggle('active', isActive);
-    dot.setAttribute('aria-pressed', String(isActive));
-  });
-}
-
-function stopCarousel() {
-  window.clearInterval(carouselTimer);
-  carouselTimer = undefined;
-}
-
-function startCarousel() {
-  stopCarousel();
-  if (
-    !carouselToggle
-    || carouselToggle.getAttribute('aria-pressed') === 'true'
-    || window.matchMedia('(prefers-reduced-motion: reduce)').matches
-  ) return;
-  carouselTimer = window.setInterval(() => showSlide(activeSlide + 1), 6500);
-}
-
 menuButton.addEventListener('click', () => {
   const isOpen = nav.classList.toggle('open');
   menuButton.setAttribute('aria-expanded', String(isOpen));
   menuButton.textContent = isOpen ? '×' : '☰';
-});
-
-document.querySelectorAll('[data-slide-step]').forEach(button => {
-  button.addEventListener('click', () => {
-    showSlide(activeSlide + Number(button.dataset.slideStep));
-    startCarousel();
-  });
-});
-
-carouselDots.forEach(button => {
-  button.addEventListener('click', () => {
-    showSlide(Number(button.dataset.slide));
-    startCarousel();
-  });
-});
-
-carouselToggle.addEventListener('click', () => {
-  const isPaused = carouselToggle.getAttribute('aria-pressed') !== 'true';
-  carouselToggle.setAttribute('aria-pressed', String(isPaused));
-  carouselToggle.textContent = isPaused ? 'Play' : 'Pause';
-  carouselToggle.setAttribute('aria-label', isPaused ? 'Play background slideshow' : 'Pause background slideshow');
-  if (isPaused) stopCarousel();
-  else startCarousel();
 });
 
 nav.querySelectorAll('a').forEach(link => {
@@ -234,6 +164,4 @@ leadForm.addEventListener('submit', event => {
 renderProperties();
 renderBuilders();
 renderDwarkaProjects();
-showSlide(0);
-if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) startCarousel();
 document.getElementById('year').textContent = new Date().getFullYear();
