@@ -1,10 +1,13 @@
 (() => {
   const channelUrl = 'https://www.youtube.com/@Home4YouRealty';
   const feedUrl = '/youtube-feed.xml';
-  const categories = {
-    m3m: /\bm3m\b/i,
-    pareena: /\bpareena\s*om\b/i
-  };
+  const categories = [
+    ['m3m', /\bm3m\b/i, 'M3M CAPITAL', 'M3M Capital'],
+    ['pareena', /\bpareena\s*om\b/i, 'PAREENA OM APARTMENT', 'Pareena Om Apartment'],
+    ['kimberly', /\bkimberly\b/i, 'KIMBERLY SUITES', 'Kimberly Suites'],
+    ['lucknow', /\b(?:lucknow|floret)\b/i, 'LUCKNOW', 'Lucknow']
+  ];
+  const categoryInfo = key => categories.find(([name]) => name === key);
 
   const getText = (element, localName, namespace) => {
     const node = namespace
@@ -39,9 +42,8 @@
 
   const getCategory = video => {
     const content = `${video.title} ${video.description}`;
-    if (categories.m3m.test(content)) return 'm3m';
-    if (categories.pareena.test(content)) return 'pareena';
-    return 'other';
+    const match = categories.find(([, pattern]) => pattern.test(content));
+    return match ? match[0] : 'other';
   };
 
   const formatDate = value => {
@@ -62,7 +64,7 @@
       </button>
     </div>
     <div class="video-card-copy">
-      <span class="video-card-category">${getCategory(video) === 'm3m' ? 'M3M CAPITAL' : getCategory(video) === 'pareena' ? 'PAREENA OM APARTMENT' : 'HOME4YOU REALTY'}</span>
+      <span class="video-card-category">${categoryInfo(getCategory(video))?.[2] || 'HOME4YOU REALTY'}</span>
       <h3>${video.title.replace(/[&<>"']/g, character => ({
         '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
       }[character]))}</h3>
@@ -100,12 +102,22 @@
     const initialCategory = gallery.dataset.videoCategory || 'all';
     const limit = Number(gallery.dataset.videoLimit) || 0;
     const filters = Array.from(gallery.querySelectorAll('[data-video-filter]'));
+    let projectPattern = null;
+    try { if (gallery.dataset.videoMatch) projectPattern = new RegExp(gallery.dataset.videoMatch, 'i'); } catch { projectPattern = null; }
+    const projectName = gallery.dataset.videoName || '';
     const render = category => {
-      const matches = category === 'all' ? videos : videos.filter(video => getCategory(video) === category);
+      const matches = projectPattern
+        ? videos.filter(video => projectPattern.test(`${video.title} ${video.description}`))
+        : category === 'all' ? videos : videos.filter(video => getCategory(video) === category);
       const visible = limit ? matches.slice(0, limit) : matches;
+      if (projectPattern) gallery.hidden = !visible.length;
+      const label = projectName || categoryInfo(category)?.[3] || 'matching';
+      const tour = projectName
+        ? ` <a href="https://wa.me/917678587078?text=${encodeURIComponent(`Hi Home4You Realty, please send me a video tour of ${projectName}.`)}" target="_blank" rel="noopener">Ask for a video tour on WhatsApp ↗</a>`
+        : ` <a href="${channelUrl}" target="_blank" rel="noopener noreferrer">Browse the YouTube channel ↗</a>`;
       list.innerHTML = visible.length
         ? visible.map(renderCard).join('')
-        : `<p class="video-status">No recent ${category === 'm3m' ? 'M3M Capital' : category === 'pareena' ? 'Pareena Om Apartment' : 'matching'} uploads were found. <a href="${channelUrl}" target="_blank" rel="noopener noreferrer">Browse the YouTube channel ↗</a></p>`;
+        : `<p class="video-status">No recent ${label.replace(/[&<>"']/g, '')} videos on our channel yet.${tour}</p>`;
       activatePlayers(list);
     };
 
@@ -140,7 +152,7 @@
       })
       .then(readVideos)
       .then(videos => initGallery(gallery, videos))
-      .catch(() => renderError(list));
+      .catch(() => { if (!gallery.dataset.videoMatch) renderError(list); });
   });
 
   const year = document.getElementById('year');
