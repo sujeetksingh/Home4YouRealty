@@ -20,16 +20,16 @@
   <link rel="stylesheet" href="/theme.css">
 </head>
 <body>
-  <div class="announcement" id="top">HOME4YOU REALTY <span>·</span> GURUGRAM · LUCKNOW · DUBAI <span>·</span> <a href="tel:+917678587078">+91 76785 87078</a></div>
+  <div class="announcement" id="top">HOME4YOU REALTY <span>·</span> GURUGRAM · DUBAI · LUCKNOW <span>·</span> <a href="tel:+917678587078">+91 76785 87078</a></div>
   <header class="site-header">
     <a class="brand" href="/" aria-label="Home4You Realty home">
       <span class="brand-crop"><img src="/home4you-logo.svg" alt="Home4You Realty" width="642" height="131"></span>
     </a>
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav class="nav" aria-label="Main navigation">
-      <a href="/#projects">Gurugram Projects</a>
-      <a href="/lucknow" aria-current="page">Lucknow Projects</a>
+      <a href="/gurugram">Gurugram Projects</a>
       <a href="/dubai">Dubai Projects</a>
+      <a href="/lucknow" aria-current="page">Lucknow Projects</a>
       <a href="/interiors">Interiors</a>
       <a href="/videos.html">Videos</a>
       <a href="#contact">Contact</a>
@@ -45,10 +45,58 @@
         <div class="kicker" style="color:#C9A46A">Lucknow · Villas &amp; flats</div>
         <h1>Villas &amp; flats <em>in Lucknow.</em></h1>
         <p>Buying a home in Lucknow for your family, for retirement or as an investment? We compare townships and gated communities across the city, check documents and UP RERA registration, and arrange your site visits.</p>
-        <div class="slide-actions"><a class="btn btn-gold" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I%20am%20looking%20for%20a%20villa%20or%20flat%20in%20Lucknow.%20My%20budget%20is%3A%20" target="_blank" rel="noopener">Share your Lucknow requirement</a><a class="btn btn-ghost" href="#projects">See projects</a></div>
+        <div class="slide-actions"><a class="btn btn-gold" href="#budget">Set your budget</a><a class="btn btn-ghost" href="#enquiry">Send an enquiry</a></div>
       </div>
     </section>
     <div class="wrap"><div class="stat-row"><div><b>Gomti Nagar Extension</b><span>Planned township belt along Shaheed Path</span></div><div><b>Sushant Golf City</b><span>Golf-course township on Sultanpur Road</span></div><div><b>IIM Road</b><span>Greener, quieter north Lucknow</span></div><div><b>UP RERA checked</b><span>We help you verify registration before you book</span></div></div></div>
+    <section class="pg-section" id="budget">
+      <div class="wrap">
+        <div class="pg-head"><div>
+          <div class="kicker">Step 1 · Your budget</div>
+          <h2>What’s your budget <em>in Lucknow?</em></h2>
+          <p>Set your price range, then choose what you want to buy. Your budget is added to the WhatsApp message automatically, so we can reply with options that fit.</p>
+        </div></div>
+        <div class="budget-box" data-finder data-city="Lucknow" data-currency="INR" data-steps="2500000,4000000,5000000,7500000,10000000,15000000,20000000,30000000,40000000,50000000,75000000,100000000">
+          <div class="budget-top">
+            <span class="budget-label">Budget range</span>
+            <output class="budget-value" id="budget-value" aria-live="polite">₹75 L – ₹2 Cr</output>
+          </div>
+          <div class="range-dual">
+            <div class="range-track"><div class="range-fill" id="range-fill"></div></div>
+            <input type="range" id="budget-min" min="0" max="11" step="1" value="3" aria-label="Minimum budget">
+            <input type="range" id="budget-max" min="0" max="11" step="1" value="6" aria-label="Maximum budget">
+          </div>
+          <div class="range-scale"><span>₹25 L</span><span>₹1 Cr</span><span>₹3 Cr</span><span>₹10 Cr+</span></div>
+        </div>
+        <div class="kicker" style="margin-top:44px">Step 2 · What you want to buy</div>
+        <div class="cat-grid">
+          <article class="cat">
+            <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F2742" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/><path d="M2 13a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v5H2z"/><path d="M5 18v2M19 18v2"/></svg></div>
+            <h3>Flats &amp; apartments</h3>
+            <p>2, 3 and 4 BHK flats in gated societies and townships, new or resale.</p>
+            <a class="btn btn-dark btn-sm" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I%20am%20interested%20in%202-4%20BHK%20flats%20in%20Lucknow." data-wa-topic="2-4 BHK flats" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+          </article>
+          <article class="cat">
+            <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F2742" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div>
+            <h3>Villas &amp; kothis</h3>
+            <p>Independent villas, kothis and duplex homes in townships or on private plots.</p>
+            <a class="btn btn-dark btn-sm" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I%20am%20interested%20in%20Villas%20and%20kothis%20in%20Lucknow." data-wa-topic="Villas and kothis" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+          </article>
+          <article class="cat">
+            <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F2742" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m7 13 2 2M10 10l2 2M13 7l2 2"/></svg></div>
+            <h3>Plots</h3>
+            <p>Residential plots in planned townships, checked for title and approvals before you pay.</p>
+            <a class="btn btn-dark btn-sm" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I%20am%20interested%20in%20Residential%20plots%20in%20Lucknow." data-wa-topic="Residential plots" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+          </article>
+          <article class="cat">
+            <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F2742" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg></div>
+            <h3>Ready or under construction</h3>
+            <p>Move in now, or buy in a newer project at an earlier stage.</p>
+            <div class="cat-actions"><a class="btn btn-dark btn-sm" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I%20am%20interested%20in%20Ready-to-move%20homes%20in%20Lucknow." data-wa-topic="Ready-to-move homes" target="_blank" rel="noopener">Ready to move</a><a class="btn btn-line btn-sm" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20I%20am%20interested%20in%20Under-construction%20projects%20in%20Lucknow." data-wa-topic="Under-construction projects" target="_blank" rel="noopener">Under construction</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
     <section class="pg-section" id="projects">
       <div class="wrap">
         <div class="pg-head"><div>
@@ -64,7 +112,7 @@
               <h3>Shalimar OneWorld</h3>
               <p>A large integrated township in Gomti Nagar Extension with independent villas, apartments, retail and clubhouse facilities.</p>
               <ul class="chips"><li>Villas</li><li>Apartments</li><li>Township</li></ul>
-              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20please%20share%20current%20options%20and%20prices%20for%20Shalimar%20OneWorld%20in%20Lucknow." target="_blank" rel="noopener">Ask for current options <span>→</span></a>
+              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20please%20share%20current%20options%20and%20prices%20for%20Shalimar%20OneWorld%20in%20Lucknow." data-wa-topic="Shalimar OneWorld" target="_blank" rel="noopener">Ask for current options <span>→</span></a>
             </div>
           </article>
           <article class="card">
@@ -74,7 +122,7 @@
               <h3>Sushant Golf City</h3>
               <p>A golf-course township in south Lucknow known for independent villas, plotted development and gated apartment blocks.</p>
               <ul class="chips"><li>Villas</li><li>Plots</li><li>Apartments</li></ul>
-              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20please%20share%20current%20options%20and%20prices%20for%20Sushant%20Golf%20City%20in%20Lucknow." target="_blank" rel="noopener">Ask for current options <span>→</span></a>
+              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20please%20share%20current%20options%20and%20prices%20for%20Sushant%20Golf%20City%20in%20Lucknow." data-wa-topic="Sushant Golf City" target="_blank" rel="noopener">Ask for current options <span>→</span></a>
             </div>
           </article>
           <article class="card">
@@ -84,7 +132,7 @@
               <h3>Eldeco City</h3>
               <p>A gated community on the greener, quieter IIM Road side of north Lucknow, with apartments and independent homes.</p>
               <ul class="chips"><li>Apartments</li><li>Independent homes</li></ul>
-              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20please%20share%20current%20options%20and%20prices%20for%20Eldeco%20City%20in%20Lucknow." target="_blank" rel="noopener">Ask for current options <span>→</span></a>
+              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20please%20share%20current%20options%20and%20prices%20for%20Eldeco%20City%20in%20Lucknow." data-wa-topic="Eldeco City" target="_blank" rel="noopener">Ask for current options <span>→</span></a>
             </div>
           </article>
           <article class="card">
@@ -94,7 +142,7 @@
               <h3>Omaxe Residency</h3>
               <p>Apartment towers in Gomti Nagar Extension, close to Shaheed Path, schools and the city’s newer commercial hubs.</p>
               <ul class="chips"><li>2 BHK</li><li>3 BHK</li><li>4 BHK</li></ul>
-              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20please%20share%20current%20options%20and%20prices%20for%20Omaxe%20Residency%20in%20Lucknow." target="_blank" rel="noopener">Ask for current options <span>→</span></a>
+              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20please%20share%20current%20options%20and%20prices%20for%20Omaxe%20Residency%20in%20Lucknow." data-wa-topic="Omaxe Residency" target="_blank" rel="noopener">Ask for current options <span>→</span></a>
             </div>
           </article>
           <article class="card">
@@ -104,7 +152,7 @@
               <h3>Independent villas & kothis</h3>
               <p>Looking for a standalone villa or kothi? Tell us the area, plot size and budget, and we’ll shortlist verified options.</p>
               <ul class="chips"><li>Villas</li><li>Kothis</li><li>Duplex</li></ul>
-              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20please%20share%20current%20options%20and%20prices%20for%20Independent%20villas%20%26%20kothis%20in%20Lucknow." target="_blank" rel="noopener">Ask for current options <span>→</span></a>
+              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20please%20share%20current%20options%20and%20prices%20for%20Independent%20villas%20%26%20kothis%20in%20Lucknow." data-wa-topic="Independent villas & kothis" target="_blank" rel="noopener">Ask for current options <span>→</span></a>
             </div>
           </article>
           <article class="card">
@@ -114,7 +162,7 @@
               <h3>Ready-to-move flats</h3>
               <p>For families who want to move in soon: completed projects with occupancy, checked for documents and resale price.</p>
               <ul class="chips"><li>Ready to move</li><li>Resale</li><li>Rental</li></ul>
-              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20please%20share%20current%20options%20and%20prices%20for%20Ready-to-move%20flats%20in%20Lucknow." target="_blank" rel="noopener">Ask for current options <span>→</span></a>
+              <a class="card-link2" href="https://wa.me/917678587078?text=Hi%20Home4You%20Realty%2C%20please%20share%20current%20options%20and%20prices%20for%20Ready-to-move%20flats%20in%20Lucknow." data-wa-topic="Ready-to-move flats" target="_blank" rel="noopener">Ask for current options <span>→</span></a>
             </div>
           </article>
         </div>
@@ -146,6 +194,35 @@
           <h2>Lucknow’s main <em>growth corridors.</em></h2>
         </div></div>
         <ul class="chips" style="gap:10px"><li style="background:#fff;font-size:14px;padding:10px 16px">Gomti Nagar</li><li style="background:#fff;font-size:14px;padding:10px 16px">Gomti Nagar Extension</li><li style="background:#fff;font-size:14px;padding:10px 16px">Shaheed Path</li><li style="background:#fff;font-size:14px;padding:10px 16px">Sushant Golf City</li><li style="background:#fff;font-size:14px;padding:10px 16px">Sultanpur Road</li><li style="background:#fff;font-size:14px;padding:10px 16px">IIM Road</li><li style="background:#fff;font-size:14px;padding:10px 16px">Faizabad Road</li><li style="background:#fff;font-size:14px;padding:10px 16px">Kanpur Road</li><li style="background:#fff;font-size:14px;padding:10px 16px">Raebareli Road</li></ul>
+      </div>
+    </section>
+    <section class="pg-section white" id="enquiry">
+      <div class="wrap split form-split">
+        <div>
+          <div class="kicker">Lucknow property enquiry</div>
+          <h2>Tell us what <em>you’re looking for.</em></h2>
+          <p>Fill in the details and tap the button. WhatsApp opens with your full enquiry ready to send to Home4You Realty on <strong>+91 76785 87078</strong>.</p>
+          <ul class="ticks">
+            <li>Options matched to your budget and area</li>
+            <li>Current prices, floor plans and UP RERA details</li>
+            <li>Site visits, or live video walkthroughs from wherever you are</li>
+          </ul>
+        </div>
+        <form class="query-form" data-wa-form="Hi Home4You Realty, I have a Lucknow property enquiry:" novalidate>
+          <div class="qf-grid">
+            <label>Your name*<input name="name" data-label="Name" autocomplete="name" required placeholder="Full name"></label><label>Mobile / WhatsApp number*<input name="mobile" data-label="Mobile" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+91 98XXX XXXXX"></label>
+            <label>Budget<input name="budget" id="form-budget" data-label="Budget" placeholder="e.g. ₹75 L – ₹2 Cr"></label>
+            <label>Property type<select name="type" data-label="Property type" data-empty="Any"><option value="">Any</option><option>2 BHK flat</option><option>3 BHK flat</option><option>4 BHK flat</option><option>Villa / kothi</option><option>Plot</option></select></label>
+            <label>Area<select name="location" data-label="Area" data-empty="Not sure yet"><option value="">Not sure yet</option><option>Gomti Nagar</option><option>Gomti Nagar Extension</option><option>Shaheed Path</option><option>Sushant Golf City</option><option>Sultanpur Road</option><option>IIM Road</option><option>Faizabad Road</option><option>Kanpur Road</option><option>Raebareli Road</option></select></label>
+            <label>Builder<select name="developer" data-label="Builder" data-empty="Any"><option value="">Any builder</option><option>Shalimar Corp</option><option>Ansal API</option><option>Eldeco</option><option>Omaxe</option><option>Other</option></select></label>
+            <label>Project name<input name="project" data-label="Project" data-empty="Not decided" placeholder="If you have one in mind"></label>
+            <label>Ready or under construction<select name="status" data-label="Ready / under construction" data-empty="Either"><option value="">Either</option><option>Ready to move</option><option>Under construction</option></select></label>
+            <label class="qf-wide">Anything else?<textarea name="notes" data-label="Notes" rows="3" placeholder="For family, retirement or investment? Timeline, questions"></textarea></label>
+          </div>
+          <p class="qf-error" role="alert" hidden>Please enter your name and a valid mobile number.</p>
+          <button class="btn btn-dark qf-submit" type="submit">Send enquiry on WhatsApp</button>
+          <p class="qf-note">Your details go only to Home4You Realty through WhatsApp.</p>
+        </form>
       </div>
     </section>
     <section class="cta-band" id="contact" aria-labelledby="contact-title">
@@ -183,5 +260,6 @@
     <a class="back-top" href="#top">BACK TO TOP ↑</a>
   </footer>
   <script src="/site.js"></script>
+  <script src="/finder.js"></script>
 </body>
 </html>

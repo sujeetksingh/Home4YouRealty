@@ -20,16 +20,16 @@
   <link rel="stylesheet" href="/theme.css">
 </head>
 <body>
-  <div class="announcement" id="top">HOME4YOU REALTY <span>·</span> GURUGRAM · LUCKNOW · DUBAI <span>·</span> <a href="tel:+917678587078">+91 76785 87078</a></div>
+  <div class="announcement" id="top">HOME4YOU REALTY <span>·</span> GURUGRAM · DUBAI · LUCKNOW <span>·</span> <a href="tel:+917678587078">+91 76785 87078</a></div>
   <header class="site-header">
     <a class="brand" href="/" aria-label="Home4You Realty home">
       <span class="brand-crop"><img src="/home4you-logo.svg" alt="Home4You Realty" width="642" height="131"></span>
     </a>
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav class="nav" aria-label="Main navigation">
-      <a href="/#projects">Gurugram Projects</a>
-      <a href="/lucknow">Lucknow Projects</a>
+      <a href="/gurugram">Gurugram Projects</a>
       <a href="/dubai" aria-current="page">Dubai Projects</a>
+      <a href="/lucknow">Lucknow Projects</a>
       <a href="/interiors">Interiors</a>
       <a href="/videos.html">Videos</a>
       <a href="#contact">Contact</a>
@@ -56,7 +56,7 @@
           <h2>What’s your budget <em>in Dubai?</em></h2>
           <p>Set your price range, then choose what you want to buy. Your budget is added to the WhatsApp message automatically, so we can reply with projects that fit.</p>
         </div></div>
-        <div class="budget-box">
+        <div class="budget-box" data-finder data-city="Dubai" data-currency="AED" data-steps="300000,500000,750000,1000000,1500000,2000000,3000000,5000000,7500000,10000000,15000000,20000000">
           <div class="budget-top">
             <span class="budget-label">Budget range</span>
             <output class="budget-value" id="budget-value" aria-live="polite">AED 750K – AED 2M</output>
@@ -66,7 +66,7 @@
             <input type="range" id="budget-min" min="0" max="11" step="1" value="2" aria-label="Minimum budget">
             <input type="range" id="budget-max" min="0" max="11" step="1" value="5" aria-label="Maximum budget">
           </div>
-          <div class="range-scale"><span>AED 300K</span><span>AED 2M</span><span>AED 5M</span><span>AED 20M+</span></div>
+          <div class="range-scale"><span>AED 300K</span><span>AED 1.5M</span><span>AED 5M</span><span>AED 20M+</span></div>
         </div>
         <div class="kicker" style="margin-top:44px">Step 2 · What you want to buy</div>
         <div class="cat-grid">
@@ -208,8 +208,9 @@
         </div></div>
       </div>
       <div class="marquee" aria-label="Top 20 Dubai developers">
-        <ul class="marquee-track"><li><span class="dev-mark">EP</span>Emaar Properties</li><li><span class="dev-mark">DP</span>DAMAC Properties</li><li><span class="dev-mark">N</span>Nakheel</li><li><span class="dev-mark">M</span>Meraas</li><li><span class="dev-mark">SR</span>Sobha Realty</li><li><span class="dev-mark">DP</span>Dubai Properties</li><li><span class="dev-mark">EP</span>Ellington Properties</li><li><span class="dev-mark">B</span>Binghatti</li><li><span class="dev-mark">AD</span>Azizi Developments</li><li><span class="dev-mark">DP</span>Danube Properties</li><li><span class="dev-mark">O</span>Omniyat</li><li><span class="dev-mark">SG</span>Select Group</li><li><span class="dev-mark">M</span>MAG</li><li><span class="dev-mark">D</span>Deyaar</li><li><span class="dev-mark">UP</span>Union Properties</li><li><span class="dev-mark">M</span>Meydan</li><li><span class="dev-mark">SD</span>Samana Developers</li><li><span class="dev-mark">AP</span>Aldar Properties</li><li><span class="dev-mark">ID</span>Imtiaz Developments</li><li><span class="dev-mark">O1</span>Object 1</li><li aria-hidden="true"><span class="dev-mark">EP</span>Emaar Properties</li><li aria-hidden="true"><span class="dev-mark">DP</span>DAMAC Properties</li><li aria-hidden="true"><span class="dev-mark">N</span>Nakheel</li><li aria-hidden="true"><span class="dev-mark">M</span>Meraas</li><li aria-hidden="true"><span class="dev-mark">SR</span>Sobha Realty</li><li aria-hidden="true"><span class="dev-mark">DP</span>Dubai Properties</li><li aria-hidden="true"><span class="dev-mark">EP</span>Ellington Properties</li><li aria-hidden="true"><span class="dev-mark">B</span>Binghatti</li><li aria-hidden="true"><span class="dev-mark">AD</span>Azizi Developments</li><li aria-hidden="true"><span class="dev-mark">DP</span>Danube Properties</li><li aria-hidden="true"><span class="dev-mark">O</span>Omniyat</li><li aria-hidden="true"><span class="dev-mark">SG</span>Select Group</li><li aria-hidden="true"><span class="dev-mark">M</span>MAG</li><li aria-hidden="true"><span class="dev-mark">D</span>Deyaar</li><li aria-hidden="true"><span class="dev-mark">UP</span>Union Properties</li><li aria-hidden="true"><span class="dev-mark">M</span>Meydan</li><li aria-hidden="true"><span class="dev-mark">SD</span>Samana Developers</li><li aria-hidden="true"><span class="dev-mark">AP</span>Aldar Properties</li><li aria-hidden="true"><span class="dev-mark">ID</span>Imtiaz Developments</li><li aria-hidden="true"><span class="dev-mark">O1</span>Object 1</li></ul>
+        <ul class="marquee-track logo-track" style="animation-duration:80s"><li title="Emaar Properties"><img src="/img/logos/emaar.svg" alt="Emaar Properties" loading="lazy" decoding="async"></li><li title="DAMAC Properties"><img src="/img/logos/damac.svg" alt="DAMAC Properties" loading="lazy" decoding="async"></li><li title="Nakheel"><img src="/img/logos/nakheel.svg" alt="Nakheel" loading="lazy" decoding="async" class="mono"></li><li title="Meraas"><img src="/img/logos/meraas.svg" alt="Meraas" loading="lazy" decoding="async"></li><li title="Sobha Realty"><img src="/img/logos/sobha.png" alt="Sobha Realty" loading="lazy" decoding="async"></li><li title="Dubai Properties"><img src="/img/logos/dubai-properties.png" alt="Dubai Properties" loading="lazy" decoding="async"></li><li title="Ellington Properties"><img src="/img/logos/ellington.png" alt="Ellington Properties" loading="lazy" decoding="async"></li><li title="Binghatti"><img src="/img/logos/binghatti.webp" alt="Binghatti" loading="lazy" decoding="async"></li><li title="Azizi Developments"><img src="/img/logos/azizi.png" alt="Azizi Developments" loading="lazy" decoding="async"></li><li title="Danube Properties"><img src="/img/logos/danube.png" alt="Danube Properties" loading="lazy" decoding="async"></li><li title="Omniyat"><img src="/img/logos/omniyat.svg" alt="Omniyat" loading="lazy" decoding="async" class="mono"></li><li title="Select Group"><img src="/img/logos/select-group.svg" alt="Select Group" loading="lazy" decoding="async"></li><li title="MAG"><img src="/img/logos/mag.png" alt="MAG" loading="lazy" decoding="async"></li><li title="Deyaar"><img src="/img/logos/deyaar.svg" alt="Deyaar" loading="lazy" decoding="async"></li><li title="Union Properties"><img src="/img/logos/union-properties.png" alt="Union Properties" loading="lazy" decoding="async"></li><li title="Nshama"><img src="/img/logos/nshama.svg" alt="Nshama" loading="lazy" decoding="async"></li><li title="Samana Developers"><img src="/img/logos/samana.png" alt="Samana Developers" loading="lazy" decoding="async"></li><li title="Aldar Properties"><img src="/img/logos/aldar.png" alt="Aldar Properties" loading="lazy" decoding="async"></li><li title="Imtiaz Developments"><img src="/img/logos/imtiaz.svg" alt="Imtiaz Developments" loading="lazy" decoding="async" class="mono"></li><li title="Object 1"><img src="/img/logos/object-1.svg" alt="Object 1" loading="lazy" decoding="async"></li><li aria-hidden="true" title="Emaar Properties"><img src="/img/logos/emaar.svg" alt="" loading="lazy" decoding="async"></li><li aria-hidden="true" title="DAMAC Properties"><img src="/img/logos/damac.svg" alt="" loading="lazy" decoding="async"></li><li aria-hidden="true" title="Nakheel"><img src="/img/logos/nakheel.svg" alt="" loading="lazy" decoding="async" class="mono"></li><li aria-hidden="true" title="Meraas"><img src="/img/logos/meraas.svg" alt="" loading="lazy" decoding="async"></li><li aria-hidden="true" title="Sobha Realty"><img src="/img/logos/sobha.png" alt="" loading="lazy" decoding="async"></li><li aria-hidden="true" title="Dubai Properties"><img src="/img/logos/dubai-properties.png" alt="" loading="lazy" decoding="async"></li><li aria-hidden="true" title="Ellington Properties"><img src="/img/logos/ellington.png" alt="" loading="lazy" decoding="async"></li><li aria-hidden="true" title="Binghatti"><img src="/img/logos/binghatti.webp" alt="" loading="lazy" decoding="async"></li><li aria-hidden="true" title="Azizi Developments"><img src="/img/logos/azizi.png" alt="" loading="lazy" decoding="async"></li><li aria-hidden="true" title="Danube Properties"><img src="/img/logos/danube.png" alt="" loading="lazy" decoding="async"></li><li aria-hidden="true" title="Omniyat"><img src="/img/logos/omniyat.svg" alt="" loading="lazy" decoding="async" class="mono"></li><li aria-hidden="true" title="Select Group"><img src="/img/logos/select-group.svg" alt="" loading="lazy" decoding="async"></li><li aria-hidden="true" title="MAG"><img src="/img/logos/mag.png" alt="" loading="lazy" decoding="async"></li><li aria-hidden="true" title="Deyaar"><img src="/img/logos/deyaar.svg" alt="" loading="lazy" decoding="async"></li><li aria-hidden="true" title="Union Properties"><img src="/img/logos/union-properties.png" alt="" loading="lazy" decoding="async"></li><li aria-hidden="true" title="Nshama"><img src="/img/logos/nshama.svg" alt="" loading="lazy" decoding="async"></li><li aria-hidden="true" title="Samana Developers"><img src="/img/logos/samana.png" alt="" loading="lazy" decoding="async"></li><li aria-hidden="true" title="Aldar Properties"><img src="/img/logos/aldar.png" alt="" loading="lazy" decoding="async"></li><li aria-hidden="true" title="Imtiaz Developments"><img src="/img/logos/imtiaz.svg" alt="" loading="lazy" decoding="async" class="mono"></li><li aria-hidden="true" title="Object 1"><img src="/img/logos/object-1.svg" alt="" loading="lazy" decoding="async"></li></ul>
       </div>
+      <p class="wrap logo-note">Logos are trademarks of their respective owners, shown only to identify developers whose projects we advise on. Home4You Realty is an independent property consultant and is not affiliated with these developers.</p>
     </section>
     <section class="pg-section alt" id="enquiry">
       <div class="wrap split form-split">
@@ -223,19 +224,18 @@
             <li>Video walkthroughs before you decide</li>
           </ul>
         </div>
-        <form class="query-form" id="dubai-form" novalidate>
+        <form class="query-form" data-wa-form="Hi Home4You Realty, I have a Dubai property enquiry:" novalidate>
           <div class="qf-grid">
-            <label>Your name*<input name="name" autocomplete="name" required placeholder="Full name"></label>
-            <label>Mobile / WhatsApp number*<input name="mobile" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+91 98XXX XXXXX"></label>
-            <label>Budget<input name="budget" id="form-budget" placeholder="e.g. AED 750K – AED 2M"></label>
-            <label>Property type<select name="type"><option value="">Any</option><option>Studio</option><option>1 bedroom</option><option>2 bedroom</option><option>3 bedroom</option><option>Villa / townhouse</option></select></label>
-            <label>Location / community<select name="location"><option value="">Not sure yet</option><option>Downtown Dubai</option><option>Dubai Marina</option><option>Business Bay</option><option>Jumeirah Village Circle (JVC)</option><option>Dubai Hills Estate</option><option>Dubai Creek Harbour</option><option>Arabian Ranches</option><option>Palm Jumeirah</option><option>DAMAC Hills</option></select></label>
-            <label>Ready or off-plan<select name="status"><option value="">Either</option><option>Ready to move</option><option>Off-plan (payment plan)</option></select></label>
-            <label>Developer<select name="developer"><option value="">Any developer</option><option>Emaar Properties</option><option>DAMAC Properties</option><option>Nakheel</option><option>Meraas</option><option>Sobha Realty</option><option>Dubai Properties</option><option>Ellington Properties</option><option>Binghatti</option><option>Azizi Developments</option><option>Danube Properties</option><option>Omniyat</option><option>Select Group</option><option>MAG</option><option>Deyaar</option><option>Union Properties</option><option>Meydan</option><option>Samana Developers</option><option>Aldar Properties</option><option>Imtiaz Developments</option><option>Object 1</option></select></label>
-            <label>Project name<input name="project" placeholder="If you have one in mind"></label>
-            <label class="qf-wide">Anything else?<textarea name="notes" rows="3" placeholder="Purpose (living / rental income), timeline, questions"></textarea></label>
+            <label>Your name*<input name="name" data-label="Name" autocomplete="name" required placeholder="Full name"></label><label>Mobile / WhatsApp number*<input name="mobile" data-label="Mobile" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+91 98XXX XXXXX"></label>
+            <label>Budget<input name="budget" id="form-budget" data-label="Budget" placeholder="e.g. AED 750K – AED 2M"></label>
+            <label>Property type<select name="type" data-label="Property type" data-empty="Any"><option value="">Any</option><option>Studio</option><option>1 bedroom</option><option>2 bedroom</option><option>3 bedroom</option><option>Villa / townhouse</option></select></label>
+            <label>Location / community<select name="location" data-label="Location" data-empty="Not sure yet"><option value="">Not sure yet</option><option>Downtown Dubai</option><option>Dubai Marina</option><option>Business Bay</option><option>Jumeirah Village Circle (JVC)</option><option>Dubai Hills Estate</option><option>Dubai Creek Harbour</option><option>Arabian Ranches</option><option>Palm Jumeirah</option><option>DAMAC Hills</option></select></label>
+            <label>Ready or off-plan<select name="status" data-label="Ready / off-plan" data-empty="Either"><option value="">Either</option><option>Ready to move</option><option>Off-plan (payment plan)</option></select></label>
+            <label>Developer<select name="developer" data-label="Developer" data-empty="Any"><option value="">Any developer</option><option>Emaar Properties</option><option>DAMAC Properties</option><option>Nakheel</option><option>Meraas</option><option>Sobha Realty</option><option>Dubai Properties</option><option>Ellington Properties</option><option>Binghatti</option><option>Azizi Developments</option><option>Danube Properties</option><option>Omniyat</option><option>Select Group</option><option>MAG</option><option>Deyaar</option><option>Union Properties</option><option>Nshama</option><option>Samana Developers</option><option>Aldar Properties</option><option>Imtiaz Developments</option><option>Object 1</option></select></label>
+            <label>Project name<input name="project" data-label="Project" data-empty="Not decided" placeholder="If you have one in mind"></label>
+            <label class="qf-wide">Anything else?<textarea name="notes" data-label="Notes" rows="3" placeholder="Purpose (living / rental income), timeline, questions"></textarea></label>
           </div>
-          <p class="qf-error" id="form-error" role="alert" hidden>Please enter your name and a valid mobile number.</p>
+          <p class="qf-error" role="alert" hidden>Please enter your name and a valid mobile number.</p>
           <button class="btn btn-dark qf-submit" type="submit">Send enquiry on WhatsApp</button>
           <p class="qf-note">Your details go only to Home4You Realty through WhatsApp.</p>
         </form>
@@ -292,6 +292,6 @@
     <a class="back-top" href="#top">BACK TO TOP ↑</a>
   </footer>
   <script src="/site.js"></script>
-  <script src="/dubai.js"></script>
+  <script src="/finder.js"></script>
 </body>
 </html>

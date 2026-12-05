@@ -43,9 +43,10 @@ function renderPropertyCard(listing) {
   const photoTag = isCategory ? 'PROPERTY SEARCH' : hasProjectImage ? 'PROJECT IMAGE' : 'ILLUSTRATIVE PHOTO';
   const locationTag = isCategory || !listing.sector ? '' : `<span class="photo-number">${escapeHtml(listing.sector)}</span>`;
   const metadata = isCategory ? 'PROPERTY SEARCH · GURUGRAM' : `${escapeHtml(listing.developer)} <span>·</span> ${escapeHtml(listing.market)}`;
-  const action = isCategory ? 'Share your requirements' : listing.micrositeUrl ? 'Explore Pareena Om Apartment' : 'Ask about this project';
-  const link = listing.micrositeUrl ? escapeHtml(listing.micrositeUrl) : enquiryLink(listing);
-  const linkTarget = listing.micrositeUrl ? '' : ' target="_blank" rel="noopener"';
+  const page = listing.micrositeUrl || listing.pageUrl;
+  const action = isCategory ? 'Share your requirements' : listing.micrositeUrl ? 'Explore Pareena Om Apartment' : listing.pageUrl ? 'View project details' : 'Ask about this project';
+  const link = page ? escapeHtml(page) : enquiryLink(listing);
+  const linkTarget = page ? '' : ' target="_blank" rel="noopener"';
   const imageAlt = isCategory || hasProjectImage
     ? `${listing.name} project image`
     : `Illustrative property photo, not a photo of ${listing.name}`;
@@ -90,7 +91,7 @@ function renderBuilders(developer = 'all') {
     const photo = `<div class="builder-photo"><img src="${escapeHtml(getProjectImage(listing))}" alt="${escapeHtml(imageAlt)}" loading="lazy" decoding="async"><span>${escapeHtml(listing.developer)} · ${photoLabel}</span></div>`;
     return `<article class="builder-card">
       ${photo}
-      <div class="builder-info"><h3>${escapeHtml(listing.name)}</h3><p>${escapeHtml(listing.sector)} <span>·</span> ${escapeHtml(listing.market)}</p><a href="#contact" class="card-link" data-enquire="${escapeHtml(listing.name)}">Ask about this project <span>↗</span></a></div>
+      <div class="builder-info"><h3>${escapeHtml(listing.name)}</h3><p>${escapeHtml(listing.sector)} <span>·</span> ${escapeHtml(listing.market)}</p>${listing.pageUrl ? `<a href="${escapeHtml(listing.pageUrl)}" class="card-link">View project <span>→</span></a>` : `<a href="#contact" class="card-link" data-enquire="${escapeHtml(listing.name)}">Ask about this project <span>↗</span></a>`}</div>
     </article>`;
   }).join('');
 }

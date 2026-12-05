@@ -1,6 +1,7 @@
 window.propertyListings = [
   {
     id: "m3m-capital-113",
+    pageUrl: "/projects/m3m-capital",
     name: "M3M Capital",
     developer: "M3M",
     market: "Dwarka Expressway",
@@ -15,20 +16,22 @@ window.propertyListings = [
   },
   {
     id: "m3m-crown-113",
+    pageUrl: "/projects/m3m-crown",
     name: "M3M Crown",
     developer: "M3M",
     market: "Dwarka Expressway",
-    sector: "Sector 113",
+    sector: "Sector 111",
     category: "apartments",
     categoryLabel: "Luxury apartments",
     propertyTypes: ["2 BHK", "3 BHK", "4 BHK"],
     transactionTypes: ["buy", "sell"],
-    highlights: "Residential project enquiry for Sector 113. Confirm project identity, configurations, status and availability.",
+    highlights: "Under-construction 3 to 4.5 BHK apartments in Sector 111. Ask for current prices and availability.",
     image: "M3M Crown.png",
     isFeatured: true
   },
   {
     id: "puri-diplomatic-residences-111",
+    pageUrl: "/projects/puri-diplomatic-residences",
     name: "Puri Diplomatic Residences",
     developer: "Puri",
     market: "Dwarka Expressway",
@@ -43,20 +46,22 @@ window.propertyListings = [
   },
   {
     id: "puri-diplomatic-greens-111",
+    pageUrl: "/projects/puri-diplomatic-greens",
     name: "Puri Diplomatic Greens",
     developer: "Puri",
     market: "Dwarka Expressway",
-    sector: "Sector 111",
+    sector: "Sector 110A",
     category: "apartments",
     categoryLabel: "Luxury apartments",
     propertyTypes: ["2 BHK", "3 BHK", "4 BHK"],
     transactionTypes: ["buy", "sell"],
-    highlights: "Residential project enquiry for Sector 111. Confirm configurations, project status and availability.",
+    highlights: "Ready-to-move 3 and 4 BHK apartments in Sector 110A. Ask for resale and rental options.",
     image: "Puri Diplomatic Greens 111.webp",
     isFeatured: true
   },
   {
     id: "puri-emerald-bay-104",
+    pageUrl: "/projects/puri-emerald-bay",
     name: "Puri Emerald Bay",
     developer: "Puri",
     market: "Dwarka Expressway",
@@ -71,6 +76,7 @@ window.propertyListings = [
   },
   {
     id: "central-park-delphine-104",
+    pageUrl: "/projects/central-park-delphine",
     name: "Central Park Delphine",
     developer: "Central Park",
     market: "Dwarka Expressway",
@@ -85,6 +91,7 @@ window.propertyListings = [
   },
   {
     id: "krisumi-36a",
+    pageUrl: "/projects/krisumi-waterfall-residences",
     name: "Krisumi",
     developer: "Krisumi",
     market: "Dwarka Expressway",
@@ -99,6 +106,7 @@ window.propertyListings = [
   },
   {
     id: "sobha-city-108",
+    pageUrl: "/projects/sobha-city",
     name: "Sobha City",
     developer: "Sobha Limited",
     market: "Dwarka Expressway",
@@ -113,6 +121,7 @@ window.propertyListings = [
   },
   {
     id: "sobha-international-city-109",
+    pageUrl: "/projects/sobha-international-city",
     name: "Sobha International City",
     developer: "Sobha Limited",
     market: "Dwarka Expressway",
@@ -127,6 +136,7 @@ window.propertyListings = [
   },
   {
     id: "experion-windchants-112",
+    pageUrl: "/projects/experion-windchants",
     name: "Experion Windchants",
     developer: "Experion",
     market: "Dwarka Expressway",
@@ -141,6 +151,7 @@ window.propertyListings = [
   },
   {
     id: "m3m-antalya-hills-79",
+    pageUrl: "/projects/m3m-antalya-hills",
     name: "M3M Antalya Hills",
     developer: "M3M",
     market: "New Gurugram",
@@ -155,6 +166,7 @@ window.propertyListings = [
   },
   {
     id: "m3m-golf-hills-79",
+    pageUrl: "/projects/m3m-golf-hills",
     name: "M3M Golf Hills",
     developer: "M3M",
     market: "New Gurugram",
@@ -169,6 +181,7 @@ window.propertyListings = [
   },
   {
     id: "emaar-digihomes-62",
+    pageUrl: "/projects/emaar-digihomes",
     name: "Emaar DigiHomes",
     developer: "Emaar",
     market: "Golf Course Extension Road",
@@ -183,6 +196,7 @@ window.propertyListings = [
   },
   {
     id: "m3m-golf-estate-65",
+    pageUrl: "/projects/m3m-golf-estate",
     name: "M3M Golf Estate",
     developer: "M3M",
     market: "Golf Course Extension Road",
@@ -197,8 +211,9 @@ window.propertyListings = [
   },
   {
     id: "trump-towers-65",
-    name: "Trump Towers",
-    developer: "Trump Towers",
+    pageUrl: "/projects/trump-towers-gurgaon",
+    name: "Trump Towers Delhi NCR",
+    developer: "Tribeca",
     market: "Golf Course Extension Road",
     sector: "Sector 65",
     category: "apartments",
@@ -211,16 +226,32 @@ window.propertyListings = [
   },
   {
     id: "m3m-the-arbour-63a",
-    name: "M3M The Arbour",
-    developer: "M3M",
+    pageUrl: "/projects/dlf-the-arbour",
+    name: "DLF The Arbour",
+    developer: "DLF",
     market: "Golf Course Extension Road",
-    sector: "Sector 63A",
+    sector: "Sector 63",
     category: "apartments",
     categoryLabel: "Luxury apartments",
     propertyTypes: ["Residential apartments"],
     transactionTypes: ["buy", "sell"],
-    highlights: "Residential project enquiry for Sector 63A. Confirm configurations, project status and availability.",
+    highlights: "Luxury 4 BHK apartments by DLF in Sector 63. Ask for current prices and availability.",
     image: "M3M The Arbour.jpg",
+    isFeatured: true
+  },
+  {
+    id: "eminence-kimberly-suites-112",
+    pageUrl: "/projects/eminence-kimberly-suites",
+    name: "Eminence Kimberly Suites",
+    developer: "Eminence",
+    market: "Dwarka Expressway",
+    sector: "Sector 112",
+    category: "apartments",
+    categoryLabel: "Serviced apartments",
+    propertyTypes: ["Studio", "1 BHK"],
+    transactionTypes: ["buy", "sell", "rent"],
+    highlights: "Ready-to-move studio (601 sq ft) and 1 BHK (795 sq ft) serviced suites with a rooftop pool.",
+    image: "img/projects/kimberly/exterior-lawn.jpg",
     isFeatured: true
   },
   {
