@@ -303,3 +303,15 @@ h1 em,h2 em{font-style:normal;color:var(--gold-t);font-weight:inherit}
 .office-visit p a{color:inherit}
 .office-actions{display:flex;gap:10px;flex-wrap:wrap}
 @media(max-width:1000px){.office-gallery{grid-template-columns:repeat(2,1fr)}.office-visit{grid-template-columns:1fr}}
+
+/* Project price list */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+.price-table{width:100%;border-collapse:collapse;font-size:15px;min-width:620px}
+.price-table th{text-align:left;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:var(--soft);padding:14px 18px}
+.price-table td{padding:14px 18px;border-top:1px solid var(--line);color:var(--ink-2)}
+.price-table td:last-child,.price-table th:last-child{text-align:right}
+.price-table .pt-price{font-weight:700;color:var(--ink)}
+.price-table tbody tr:hover{background:#FBFAF7}
+.spec-list{columns:2;column-gap:40px}.spec-list li{break-inside:avoid}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:700px){.spec-list{columns:1}}
