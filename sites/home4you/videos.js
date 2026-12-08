@@ -5,7 +5,8 @@
     ['m3m', /\bm3m\b/i, 'M3M CAPITAL', 'M3M Capital'],
     ['pareena', /\bpareena\s*om\b/i, 'PAREENA OM APARTMENT', 'Pareena Om Apartment'],
     ['kimberly', /\bkimberly\b/i, 'KIMBERLY SUITES', 'Kimberly Suites'],
-    ['lucknow', /\b(?:lucknow|floret)\b/i, 'LUCKNOW', 'Lucknow']
+    ['lucknow', /\b(?:lucknow|floret)\b/i, 'LUCKNOW', 'Lucknow'],
+    ['dubai', /\b(?:dubai|binghatti)\b(?!\s*expressway)/i, 'DUBAI', 'Dubai']
   ];
   const categoryInfo = key => categories.find(([name]) => name === key);
 
