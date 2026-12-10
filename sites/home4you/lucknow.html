@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#0F2742">
   <title>Villas, Plots & Flats in Lucknow | Floret Town & More | Home4You Realty</title>
   <meta name="description" content="Compare Lucknow projects by budget, type and size: F.B. Floret Town villas near Kisan Path, Shalimar OneWorld, Eldeco City, Omaxe Residency and more. UP RERA-checked advice from Home4You Realty.">
+  <meta name="keywords" content="property in Lucknow, flats in Lucknow, villas in Lucknow, plots in Lucknow, villa plots Lucknow, flat price in Lucknow, resale property Lucknow, Floret Town Lucknow, Deva Road villas, Kisan Path property, Gomti Nagar Extension flats, Sultanpur Road property, IIM Road villas, Shalimar OneWorld, Eldeco City Lucknow, Omaxe Residency Lucknow, UP RERA projects Lucknow, property dealer Lucknow, Home4You Realty">
   <link rel="canonical" href="https://home4you.in/lucknow">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Home4You Realty">
@@ -70,28 +71,31 @@
     <section class="pg-section" id="finder">
       <div class="wrap">
         <div class="pg-head"><div>
-          <div class="kicker">Step 1 · Your budget</div>
+          <div class="kicker">Project finder · Lucknow</div>
           <h2>Find projects <em>in your budget.</em></h2>
-          <p>Move the slider to your budget, then narrow down by area, type of home, size and status. The list updates as you go, and your budget is added to any WhatsApp message you send us.</p>
+          <p>Pick a budget, then add any filter you like. Projects that don’t fit are hidden straight away, and the tags under the filters show exactly what is applied. Tap × on a tag to undo it. Your budget is added to any WhatsApp message you send us.</p>
         </div></div>
-        <div class="budget-box" data-finder data-city="Lucknow" data-currency="INR" data-steps="2500000,4000000,5000000,7500000,10000000,15000000,20000000,30000000,40000000,50000000,75000000,100000000">
-          <div class="budget-top">
-            <span class="budget-label">Budget range</span>
-            <output class="budget-value" id="budget-value" aria-live="polite">₹50 L – ₹5 Cr</output>
-          </div>
+        <div class="budget-box finder-panel" data-finder data-city="Lucknow" data-currency="INR" data-steps="2500000,4000000,5000000,7500000,10000000,15000000,20000000,30000000,40000000,50000000,75000000,100000000" data-presets="0-2|Under ₹50 L;2-4|₹50 L – 1 Cr;4-6|₹1 – 2 Cr;6-9|₹2 – 5 Cr;9-11|₹5 Cr +">
+          <div class="fp-step"><span class="fp-num">1</span><div class="fp-text"><h3>Choose your budget</h3><p>Tap a range, or drag the two handles for an exact budget.</p></div><output class="budget-value" id="budget-value" aria-live="polite">Any budget</output></div>
+          <div class="bchips" id="budget-presets" role="group" aria-label="Quick budget ranges"></div>
           <div class="range-dual">
             <div class="range-track"><div class="range-fill" id="range-fill"></div></div>
-            <input type="range" id="budget-min" min="0" max="11" step="1" value="2" aria-label="Minimum budget">
-            <input type="range" id="budget-max" min="0" max="11" step="1" value="9" aria-label="Maximum budget">
+            <input type="range" id="budget-min" min="0" max="11" step="1" value="0" aria-label="Minimum budget">
+            <input type="range" id="budget-max" min="0" max="11" step="1" value="11" aria-label="Maximum budget">
           </div>
-          <div class="range-scale"><span>₹25 L</span><span>₹1 Cr</span><span>₹3 Cr</span><span>₹10 Cr+</span></div>
-        </div>
-        <div class="finder-bar">
+          <div class="range-scale"><span>Any</span><span>₹1 Cr</span><span>₹3 Cr</span><span>₹10 Cr+</span></div>
+          <div class="fp-step fp-step-2"><span class="fp-num">2</span><div class="fp-text"><h3>Narrow it down <small>Optional</small></h3><p>Leave a filter on “All” or “Any” to keep every option.</p></div></div>
+          <div class="finder-bar">
           <label>Area<select data-filter="area"><option value="">All areas</option><option value="deva">Deva Road &amp; Kisan Path</option><option value="gne">Gomti Nagar Extension</option><option value="iim">IIM Road</option><option value="sultanpur">Sultanpur Road</option></select></label>
           <label>Property type<select data-filter="kind"><option value="">All types</option><option value="apartment">Apartments</option><option value="villa">Villas</option><option value="plot">Villa plots</option></select></label>
           <label>Home size<select data-filter="size"><option value="">Any size</option><option value="2">2 BHK</option><option value="3">3 BHK</option><option value="4">4 BHK &amp; larger</option></select></label>
           <label>Status<select data-filter="status"><option value="">Any status</option><option value="ready">Ready to move</option><option value="uc">Under construction</option></select></label>
-          <div class="finder-meta"><output id="finder-count" aria-live="polite"></output><button type="button" class="btn btn-line btn-sm" id="finder-reset">Reset</button></div>
+          </div>
+        </div>
+        <div class="finder-result">
+          <p class="fr-count" id="finder-count" aria-live="polite"></p>
+          <div class="fr-pills" id="finder-pills"></div>
+          <button type="button" class="fr-clear" id="finder-reset" hidden>Clear all</button>
         </div>
         <div class="cards pcards">
           <article class="card pcard" data-pcard data-min="9500000" data-max="65000000" data-area="deva" data-kind="villa plot" data-size="3 4" data-status="uc">
@@ -155,7 +159,7 @@
             </div>
           </article>
         </div>
-        <p class="finder-empty" id="finder-empty" hidden>No listed project matches these filters. <a href="#enquiry">Send us your requirement</a> and we’ll check current options, including resale units.</p>
+        <p class="finder-empty" id="finder-empty" hidden>No listed project matches these filters. <a href="#finder" data-finder-clear>Clear all filters</a> or <a href="#enquiry">send us your requirement</a> and we’ll check current options, including resale units.</p>
         <p class="note">Indicative budgets are based on public listings, developer information and our own project material as of December 2026, and vary by plot, villa size and floor. Photos marked illustrative are not of the named project. Always confirm the current price, UP RERA registration and possession date before booking.</p>
       </div>
     </section>
@@ -176,7 +180,7 @@
     <section class="pg-section alt">
       <div class="wrap">
         <div class="pg-head"><div>
-          <div class="kicker">Step 2 · What you want</div>
+          <div class="kicker">By type of home</div>
           <h2>Not sure about a project? <em>Start with the home.</em></h2>
           <p>Choose a category and we’ll send options within your budget, including resale homes that aren’t listed here.</p>
         </div></div>
