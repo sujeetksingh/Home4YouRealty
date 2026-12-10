@@ -1,0 +1,42 @@
+/* Dwarka Expressway price list finder (price-list.html) */
+.pf{--card:#fff;--ink:#14202f;--mut:#5b6573;--line:#e3ded3;--navy:#0F2742;--gold:#C9A46A;--gold2:#8f6c34;--soft:#fbf6ec;color:var(--ink)}
+.pf *{box-sizing:border-box;min-width:0}
+.pf button,.pf select,.pf input{font:inherit;color:inherit}
+.pf-segs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:22px}
+.pf .seg{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:14px 16px;text-align:left;cursor:pointer;box-shadow:0 6px 20px rgba(15,39,66,.08);min-height:44px;transition:border-color .15s,transform .15s}
+.pf .seg:hover{transform:translateY(-2px)}
+.pf .seg[aria-pressed=true]{border-color:var(--gold);background:var(--soft)}
+.pf .seg strong{display:block;font-size:17px}
+.pf .seg small{display:block;color:var(--mut);font-size:13px}
+.pf .seg em{font-style:normal;float:right;font-weight:700;color:var(--gold2)}
+.pf .filters{display:block}
+.pf .crumbs,.pf .crumbs a{color:var(--mut)}
+.pf .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.pf .lab{font-size:13px;font-weight:700;color:var(--mut);width:70px}
+.pf .chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;font-size:14px;white-space:nowrap}
+.pf .chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.pf .tools{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:10px;margin:6px 0 4px}
+.pf .tools input,.pf .tools select{height:46px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 12px;font-size:16px;width:100%}
+.pf .reset{height:46px;border:0;background:none;color:var(--gold2);font-weight:700;cursor:pointer;padding:0 8px}
+.pf :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.pf .note{display:none;background:var(--soft);border:1px solid var(--gold);border-left-width:5px;border-radius:10px;padding:12px 16px;font-size:14px;margin:10px 0 0}
+.pf .note.on{display:block}
+.pf .count{font-weight:700;margin:18px 0 10px}
+.pf .count span{color:var(--mut);font-weight:500}
+.pf .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.pf .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;display:flex;flex-direction:column;gap:8px;animation:pfin .25s ease}
+@keyframes pfin{from{opacity:0;transform:translateY(6px)}}
+.pf .tag{align-self:flex-start;font-size:12px;font-weight:700;border-radius:6px;padding:3px 8px}
+.pf .t-aff{background:#e4f1ea;color:#1f6b45}.pf .t-mid{background:#e6edf7;color:#24467a}.pf .t-lux{background:#f4ead8;color:#7a5520}
+.pf .card h3{margin:0;font-size:18px;line-height:1.25}
+.pf .meta{font-size:14px;color:var(--mut);display:flex;flex-wrap:wrap;gap:4px 12px}
+.pf .price{font-size:21px;font-weight:800;color:var(--navy);white-space:nowrap}
+.pf .st{font-size:13px;font-weight:600}.pf .st.r{color:#1f8a52}.pf .st.u{color:#b26b12}.pf .st.n{color:#2f62b8}
+.pf .acts{margin-top:auto;display:flex;gap:8px}
+.pf .go,.pf .more{flex:1;white-space:nowrap;padding:0 10px;display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;font-weight:700;text-decoration:none;font-size:15px}
+.pf .go{background:#1fa855;color:#fff;flex:2}.pf .go:hover{background:#178a45}
+.pf .more{border:1px solid var(--line);color:var(--navy)}
+.pf .empty{grid-column:1/-1;text-align:center;padding:40px 16px;color:var(--mut)}
+.pf .disc{font-size:13px;color:var(--mut);margin-top:22px}
+@media(max-width:760px){.pf-segs{grid-template-columns:repeat(2,minmax(0,1fr))}.pf .tools{grid-template-columns:1fr 1fr}.pf .tools input{grid-column:1/-1}.pf .reset{grid-column:1/-1;justify-self:start}.pf .filters>.row{flex-direction:column;align-items:flex-start;gap:6px}.pf .filters>.row>.row{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:4px;scrollbar-width:none}.pf .chip{flex:none}}
+@media (prefers-reduced-motion:reduce){.pf *{animation:none!important;transition:none!important}}
