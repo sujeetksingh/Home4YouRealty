@@ -31,7 +31,14 @@
     </a>
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav class="nav" aria-label="Main navigation">
-      <a href="/gurugram">Gurugram Projects</a>
+      <div class="nav-drop"><a href="/gurugram">Gurugram Projects</a><button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="nav-gurugram" aria-label="Gurugram property types"></button>
+        <div class="nav-menu" id="nav-gurugram">
+          <a href="/gurugram">Residential</a>
+          <a href="/office-space-gurgaon">Office space</a>
+          <a href="/commercial-shops-gurgaon">Commercial shops</a>
+          <a href="/plots-gurgaon">Plots</a>
+        </div>
+      </div>
       <a href="/dubai">Dubai Projects</a>
       <a href="/lucknow">Lucknow Projects</a>
       <a href="/interiors" aria-current="page">Interiors</a>
@@ -211,5 +218,6 @@
   <script src="/interiors.js" defer></script>
   <script src="/site.js"></script>
   <script src="/tour.js" defer></script>
+  <script src="/nav.js"></script>
 </body>
 </html>

@@ -30,7 +30,14 @@
     </a>
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav class="nav" aria-label="Main navigation">
-      <a href="/gurugram" aria-current="page">Gurugram Projects</a>
+      <div class="nav-drop"><a href="/gurugram" aria-current="page">Gurugram Projects</a><button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="nav-gurugram" aria-label="Gurugram property types"></button>
+        <div class="nav-menu" id="nav-gurugram">
+          <a href="/gurugram">Residential</a>
+          <a href="/office-space-gurgaon">Office space</a>
+          <a href="/commercial-shops-gurgaon">Commercial shops</a>
+          <a href="/plots-gurgaon">Plots</a>
+        </div>
+      </div>
       <a href="/dubai">Dubai Projects</a>
       <a href="/lucknow">Lucknow Projects</a>
       <a href="/interiors">Interiors</a>
@@ -62,7 +69,7 @@
           <h2>About <em>M3M Capital.</em></h2>
           <p class="lead">M3M Capital is a high-rise residential project by M3M India in Sector 113, at the Delhi end of the Dwarka Expressway. HRERA records describe a licensed site of about 15 acres, developed in phases with residential towers and a retail block. Our office is in Sector 113, so this is a project we visit often and film for our YouTube channel.</p>
           <h3 class="sub">Highlights</h3>
-          <ul class="ticks"><li>Sector 113, close to the Delhi border, Dwarka and IGI Airport</li><li>Apartments in 2.5, 3 and 3.5 BHK layouts</li><li>Retail block within the development</li><li>Possession is phase-wise: we confirm the status of each tower</li></ul>
+          <ul class="ticks"><li>Sector 113, close to the Delhi border, Dwarka and IGI Airport</li><li>Apartments in 2.5, 3 and 3.5 BHK layouts</li><li>Shops on the same site: see <a href="/projects/m3m-capital-walk" style="text-decoration:underline">M3M Capital Walk</a></li><li>Possession is phase-wise: we confirm the status of each tower</li></ul>
           <h3 class="sub">Location</h3>
           <p>The Dwarka Expressway links Dwarka in Delhi with NH-48 near Kherki Daula, giving these sectors quick access to IGI Airport, Delhi and Cyber City.</p>
         </div>
@@ -190,5 +197,6 @@
   <script src="/tour.js" defer></script>
   <script src="/finder.js"></script>
   <script src="/videos.js"></script>
+  <script src="/nav.js"></script>
 </body>
 </html>
