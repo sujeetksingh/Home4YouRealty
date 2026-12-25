@@ -104,3 +104,8 @@
     if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) show(index + (dx < 0 ? 1 : -1));
   });
 })();
+
+// Discourage saving photos through right-click, long-press or drag. The logo inside each file is the real protection.
+['contextmenu', 'dragstart'].forEach(type => document.addEventListener(type, event => {
+  if (event.target.closest && event.target.closest('.ix-hero,.ix-tile,.ix-fig,.ix-lightbox')) event.preventDefault();
+}));

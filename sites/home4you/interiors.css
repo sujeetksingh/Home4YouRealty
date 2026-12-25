@@ -162,3 +162,7 @@
   .ix *,.ix *:after,.ix-lightbox,.ix-lightbox *{animation:none!important;transition:none!important}
   .ix-js [data-reveal],.ix-js .ix-fig,.ix-js .ix-tile{opacity:1;transform:none;clip-path:none}
 }
+
+/* Photo protection: the logo is part of each image file; this only discourages casual saving. */
+.ix-hero-img,.ix-tile,.ix-tile img,.ix-fig,.ix-fig img,.ix-lightbox img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}
+@media print{.ix-hero-img,.ix-tile,.ix-fig,.ix-lightbox{display:none!important}}
