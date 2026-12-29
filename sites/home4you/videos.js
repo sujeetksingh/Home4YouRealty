@@ -114,7 +114,7 @@
       if (projectPattern) gallery.hidden = !visible.length;
       const label = projectName || categoryInfo(category)?.[3] || 'matching';
       const tour = projectName
-        ? ` <a href="https://wa.me/917678587078?text=${encodeURIComponent(`Hi Home4You Realty, please send me a video tour of ${projectName}.`)}" target="_blank" rel="noopener">Ask for a video tour on WhatsApp ↗</a>`
+        ? ` <a href="https://wa.me/${document.body.dataset.waNumber || "917678587078"}?text=${encodeURIComponent(`Hi Home4You Realty, please send me a video tour of ${projectName}.`)}" target="_blank" rel="noopener">Ask for a video tour on WhatsApp ↗</a>`
         : ` <a href="${channelUrl}" target="_blank" rel="noopener noreferrer">Browse the YouTube channel ↗</a>`;
       list.innerHTML = visible.length
         ? visible.map(renderCard).join('')

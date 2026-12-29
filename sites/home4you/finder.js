@@ -2,7 +2,7 @@
 // summary of what is applied, WhatsApp links that carry the chosen budget, and enquiry forms
 // that open a ready-to-send WhatsApp message.
 (() => {
-  const WHATSAPP = '917678587078';
+  const WHATSAPP = document.body.dataset.waNumber || '917678587078'; // Lucknow pages set their own number
   const root = document.querySelector('[data-finder]');
   const city = root ? root.dataset.city : (document.body.dataset.city || '');
   const currency = root ? root.dataset.currency : 'INR';

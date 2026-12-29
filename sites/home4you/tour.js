@@ -6,7 +6,7 @@
 
   const VIDEO_ID = 'Prd-6quCQ2g';
   const BASE = 'https://home4you.in';
-  const WA = 'https://wa.me/917678587078?text=' + encodeURIComponent('Hi Home4You Realty, I watched your website tour and would like to talk about a property.');
+  const WA = 'https://wa.me/' + (document.body.dataset.waNumber || '917678587078') + '?text=' + encodeURIComponent('Hi Home4You Realty, I watched your website tour and would like to talk about a property.');
 
   const css = `
 .h4y-tour-btn{position:fixed;left:20px;bottom:20px;z-index:900;display:flex;align-items:center;gap:12px;padding:6px 20px 6px 6px;border:0;border-radius:999px;background:#0F2742;color:#fff;font-family:inherit;font-weight:600;font-size:14px;line-height:1.2;letter-spacing:.01em;cursor:pointer;box-shadow:0 14px 34px rgba(15,39,66,.32),0 0 0 1px rgba(201,164,106,.35);transition:transform .25s ease,box-shadow .25s ease,opacity .25s ease}
